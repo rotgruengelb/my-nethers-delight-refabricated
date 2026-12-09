@@ -14,7 +14,11 @@ import org.spongepowered.asm.mixin.injection.At;
 @MixinEnvironment(type = MixinEnvironment.Env.MAIN)
 @Mixin(MushroomBlock.class)
 public class MushroomBlockMixin {
+    //? if >=26.4 {
+    /*@ModifyExpressionValue(method = "canSurvive", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/MushroomBlock;canSupportCenter(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z"))
+    *///?} else {
     @ModifyExpressionValue(method = "canSurvive", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/MushroomBlock;mayPlaceOn(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Z"))
+    //?}
     private boolean mynethersdelightrefabricated$allowPlantsOnMushroom(boolean original, BlockState state, LevelReader level, BlockPos pos) {
 		BlockState blockState = level.getBlockState(pos.below());
 

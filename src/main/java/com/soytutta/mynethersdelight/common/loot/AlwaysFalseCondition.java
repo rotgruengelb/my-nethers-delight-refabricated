@@ -6,6 +6,9 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 //? if <26.1.2 {
 import net.minecraft.world.level.storage.loot.predicates.LootItemConditionType;
 //?}
+//? if >=26.4 {
+//import net.minecraft.world.level.storage.loot.ValidationContext;
+//?}
 
 public class AlwaysFalseCondition implements LootItemCondition {
     public static final MapCodec<AlwaysFalseCondition> CODEC = MapCodec.unit(AlwaysFalseCondition::new);
@@ -29,4 +32,15 @@ public class AlwaysFalseCondition implements LootItemCondition {
         return TYPE;
     }
 	//?}
+
+	//? if >=26.4 {
+	/*@Override
+	public void validate(ValidationContext context) {
+	}
+
+	@Override
+	public Boolean constantValue(LootItemCondition.ConstantConditionEvaluationContext context) {
+		return Boolean.FALSE;
+	}
+	*///?}
 }

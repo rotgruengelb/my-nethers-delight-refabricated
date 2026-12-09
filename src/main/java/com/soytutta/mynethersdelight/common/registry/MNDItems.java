@@ -13,6 +13,9 @@ import com.soytutta.mynethersdelight.common.utility.MNDFood;
 import com.soytutta.mynethersdelight.common.utility.MNDFoodValues;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
+//? if >=26.4 {
+//import net.minecraft.core.dispenser.DispenseBehavior;
+//?}
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -40,6 +43,9 @@ import vectorwing.farmersdelight.common.item.PopsicleItem;
 //?}
 
 import java.util.function.Function;
+//? if >=26.4 {
+//import java.util.List;
+//?}
 
 public class MNDItems {
 	public static final Item BLAZIER = register("blazier", namedAfterBlock(MNDBlocks.BLAZIER_BLOCK), p -> new MNDBlazierItem(MNDBlocks.BLAZIER_BLOCK, p));
@@ -87,7 +93,11 @@ public class MNDItems {
 	public static final Item WARPED_FUNGUS_COLONY = register("warped_fungus_colony", blockItem(), p -> new MushroomColonyItem(MNDBlocks.WARPED_FUNGUS_COLONY, p));
 	public static final Item CRIMSON_FUNGUS_COLONY = register("crimson_fungus_colony", blockItem(), p -> new MushroomColonyItem(MNDBlocks.CRIMSON_FUNGUS_COLONY, p));
 	// STRIDER
-	public static final Item STRIDER_ROCK = register("strider_rock", new Item.Properties().stacksTo(16).fireResistant(), StriderRockItem::new);
+	//? if >=26.4 {
+	/*public static final ResourceKey<List<DispenseBehavior>> STRIDER_ROCK_DISPENSE_BEHAVIOR =
+			ResourceKey.create(Registries.DISPENSE_BEHAVIOR, MyNethersDelight.id("strider_rock"));
+	*///?}
+	public static final Item STRIDER_ROCK = register("strider_rock", striderRockProperties(), StriderRockItem::new);
 	public static final Item STRIDER_EGG = register("strider_egg", foodItem(MNDFoodValues.STRIDER_EGG).stacksTo(16), StriderEggItem::new);
 	public static final Item ENCHANTED_GOLDEN_EGG = register("enchanted_golden_egg", foodItem(MNDFoodValues.ENCHANTED_GOLDEN_EGG).rarity(Rarity.EPIC).component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true), GoldenEggItem::new);
 	public static final Item GOLDEN_EGG = register("golden_egg", foodItem(MNDFoodValues.GOLDEN_EGG).rarity(Rarity.RARE), GoldenEggItem::new);
@@ -176,6 +186,14 @@ public class MNDItems {
 
 	private static Item.Properties basicItem() {
 		return new Item.Properties();
+	}
+
+	private static Item.Properties striderRockProperties() {
+		Item.Properties properties = new Item.Properties().stacksTo(16).fireResistant();
+		//? if >=26.4 {
+		/*properties.dispensed(STRIDER_ROCK_DISPENSE_BEHAVIOR);
+		*///?}
+		return properties;
 	}
 
 	private static Item.Properties blockItem() {

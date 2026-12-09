@@ -284,4 +284,12 @@ stonecutter {
 		replace("ResourceKey<Feature<?>> POWDERY_CANE_KEY", "ResourceKey<Feature> POWDERY_CANE_KEY")
 		replace("public static final Feature<PowderyCaneConfiguration> POWDERY_CANE", "public static final Feature POWDERY_CANE")
 	}
+	replacements.string(current.parsed >= "26.4") {
+		replace("import net.minecraft.world.level.block.SoundType;", "import net.minecraft.world.level.block.sounds.BlockSoundSets;")
+		replace("SoundType.", "BlockSoundSets.")
+		replace("SoundEvents.HONEYCOMB_WAX_ON,", "SoundEvents.HONEYCOMB_WAX_ON.value(),")
+		replace("Mth.clamp(", "Math.clamp(")
+		replace("getUpdateTag(HolderLookup.Provider registries)", "getUpdateTag(HolderGetter.Provider registries)")
+		replace("Fluids.WATER.getSource(false)", "Fluids.WATER.getSource()")
+	}
 }

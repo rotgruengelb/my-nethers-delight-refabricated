@@ -264,7 +264,11 @@ public class StuffedHoglinBlock extends HorizontalDirectionalBlock {
             }
 
             if (servings == 0) {
+                //? if >=26.4 {
+                /*level.playSound(null, pos, SoundEvents.WOOD.breakSound().orElseThrow(), SoundSource.PLAYERS, 1.0F, 1.0F);
+                *///?} else {
                 level.playSound(null, pos, SoundEvents.WOOD_BREAK, SoundSource.PLAYERS, 1.0F, 1.0F);
+                //?}
                 level.destroyBlock(pos, true);
             } else {
                 //? if >=1.21.11 {
