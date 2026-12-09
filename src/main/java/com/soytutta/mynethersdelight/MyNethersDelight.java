@@ -22,7 +22,9 @@ import com.soytutta.mynethersdelight.common.registry.MNDRecipeSerializers;
 import com.soytutta.mynethersdelight.platform.Platform;
 import com.soytutta.mynethersdelight.platform.fabric.FabricPlatform;
 import com.soytutta.mynethersdelight.common.loot.MNDRefabricatedLootModificationEvents;
+//? if <26.4 {
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+//?}
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 //? if >=1.21.11
@@ -38,14 +40,32 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.client.renderer.blockentity.SignRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
+//? if <26.4 {
 import net.minecraft.core.dispenser.ProjectileDispenseBehavior;
+//?}
 import net.minecraft.resources.ResourceLocation;
 //? if <26.3 {
 import net.minecraft.world.item.HoeItem;
 //?}
+//? if <26.4 {
 import net.minecraft.world.level.block.DispenserBlock;
+//?}
 //? if >=26.3 {
 //import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
+//?}
+//? if >=26.4 {
+//import net.minecraft.client.core.registries.BuiltInClientRegistries;
+//import net.minecraft.client.core.registries.ClientRegistries;
+//import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
+//import net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState;
+//import net.minecraft.client.renderer.entity.EntityRendererProvider;
+//import net.minecraft.core.Registry;
+//import net.minecraft.core.registries.BuiltInRegistries;
+//import net.minecraft.resources.ResourceKey;
+//import net.minecraft.world.entity.Entity;
+//import net.minecraft.world.entity.EntityType;
+//import net.minecraft.world.level.block.entity.BlockEntity;
+//import net.minecraft.world.level.block.entity.BlockEntityType;
 //?}
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -92,7 +112,9 @@ public class MyNethersDelight {
 		RecipeSynchronization.synchronizeRecipeSerializer(MNDRecipeSerializers.BLAZIER_COOLING);
 		*///?}
 
+		//? if <26.4 {
 		DispenserBlock.registerBehavior(MNDItems.STRIDER_ROCK, new ProjectileDispenseBehavior(MNDItems.STRIDER_ROCK));
+		//?}
 
 		ServerLifecycleEvents.SERVER_STARTING.register(server -> {
 			PoachingFailureRegistry.registerAll();
@@ -115,14 +137,24 @@ public class MyNethersDelight {
 		LOGGER.info("Initializing {} Client on {}", MOD_ID, MyNethersDelight.xplat().loader());
 		LOGGER.debug("{}: { version: {}; friendly_name: {} }", MOD_ID, MOD_VERSION, MOD_FRIENDLY_NAME);
 
+		//? if >=26.4 {
+		/*registerEntityRenderer(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
+		*///?} else {
 		EntityRendererRegistry.register(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
+		//?}
 
 		//? if <1.21.11 {
 		BlockEntityRenderers.register(MNDBlockEntityTypes.NETHER_STOVE, DefaultStoveRenderer::new);
 		//?}
+		//? if >=26.4 {
+		/*registerBlockEntityRenderer(MNDBlockEntityTypes.BLAZIER, BlazeFireRenderer::new);
+		registerBlockEntityRenderer(MNDBlockEntityTypes.MND_SIGN, StandingSignRenderer::new);
+		registerBlockEntityRenderer(MNDBlockEntityTypes.MND_HSIGN, HangingSignRenderer::new);
+		*///?} else {
 		BlockEntityRenderers.register(MNDBlockEntityTypes.BLAZIER, BlazeFireRenderer::new);
 		BlockEntityRenderers.register(MNDBlockEntityTypes.MND_SIGN, SignRenderer::new);
 		BlockEntityRenderers.register(MNDBlockEntityTypes.MND_HSIGN, HangingSignRenderer::new);
+		//?}
 
 		RenderLayers.cutout(MNDBlocks.POWDERY_DOOR);
 		RenderLayers.cutout(MNDBlocks.POWDERY_TRAPDOOR);
@@ -144,6 +176,20 @@ public class MyNethersDelight {
 		RenderLayers.cutout(MNDBlocks.COLD_STRIDERLOAF_BLOCK);
 		RenderLayers.cutout(MNDBlocks.GOLDEN_TROPHY);
 	}
+
+	//? if >=26.4 {
+	/*private static <T extends Entity> void registerEntityRenderer(EntityType<? extends T> type, EntityRendererProvider<T> renderer) {
+		Registry.register(BuiltInClientRegistries.ENTITY_RENDERER,
+				ResourceKey.create(ClientRegistries.ENTITY_RENDERER, BuiltInRegistries.ENTITY_TYPE.getKey(type)),
+				renderer);
+	}
+
+	private static <T extends BlockEntity, S extends BlockEntityRenderState> void registerBlockEntityRenderer(BlockEntityType<? extends T> type, BlockEntityRendererProvider<T, S> renderer) {
+		Registry.register(BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,
+				ResourceKey.create(ClientRegistries.BLOCK_ENTITY_RENDERER, BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(type)),
+				renderer);
+	}
+	*///?}
 
 	public static Platform xplat() {
 		return PLATFORM;

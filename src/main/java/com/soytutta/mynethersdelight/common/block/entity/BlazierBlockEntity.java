@@ -10,6 +10,9 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
+//? if >=26.4 {
+//import net.minecraft.core.HolderGetter;
+//?}
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.component.DataComponentMap;
 import net.minecraft.core.component.DataComponents;
@@ -305,13 +308,14 @@ BlazierBlockEntity extends BlockEntity implements Clearable {
             case BAKING -> 3.0;
             case CAMPFIRE -> 1.0;
         };
-        return (int) Math.max(1, //? if >=1.21.11 {
+        return (int) Math.max(1,
+			//? if >=1.21.11 {
 			//recipe.cookingTime()
-//? } else {
+			//? } else {
 			recipe.getCookingTime()
-//?}
-                * modeMultiplier
-//                * MNDConfiguration.blazierCookingTimeMultiplier()
+			//?}
+            * modeMultiplier
+			//* MNDConfiguration.blazierCookingTimeMultiplier()
 		);
     }
 
@@ -444,8 +448,6 @@ BlazierBlockEntity extends BlockEntity implements Clearable {
     //? if >=1.21.11 {
     /*@Override
     public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
-        // 1.21.11 sends an empty update tag by default, the contents of the blazier
-        // would never reach the client.
         try (ProblemReporter.ScopedCollector collector = new ProblemReporter.ScopedCollector(this.problemPath(), MyNethersDelight.LOGGER)) {
             TagValueOutput output = TagValueOutput.createWithContext(collector, registries);
             ContainerHelper.saveAllItems(output, this.items, true);
