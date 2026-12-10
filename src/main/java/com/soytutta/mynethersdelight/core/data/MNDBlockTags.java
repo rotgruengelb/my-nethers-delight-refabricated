@@ -78,6 +78,11 @@ public class MNDBlockTags extends FabricTagProvider.BlockTagProvider {
 		//? if >=26.1.2 {
 		//this.tag(BlockTags.GROWS_CROPS).add(keyOf(MNDBlocks.RESURGENT_SOIL, MNDBlocks.RESURGENT_SOIL_FARMLAND));
 		//?}
+		// https://github.com/rotgruengelb/my-nethers-delight-refabricated/issues/18
+		//? if >=26.3 {
+		//this.tag(BlockTags.DANGEROUS_FOR_TELEPORTATION).add(keyOf(MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CANE));
+		//this.tag(BlockTags.CONSUMABLE_DOES_NOT_TELEPORT_TO).add(keyOf(MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CANE));
+		//?}
 		this.tag(BlockTags.SMALL_FLOWERS).add(keyOf(MNDBlocks.BULLET_PEPPER));
 		this.tag(BlockTags.FENCES).add(keyOf(MNDBlocks.POWDERY_FENCE));
 		// https://github.com/rotgruengelb/my-nethers-delight-refabricated/issues/17
