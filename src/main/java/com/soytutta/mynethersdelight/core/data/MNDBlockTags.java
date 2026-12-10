@@ -80,6 +80,10 @@ public class MNDBlockTags extends FabricTagProvider.BlockTagProvider {
 		//?}
 		this.tag(BlockTags.SMALL_FLOWERS).add(keyOf(MNDBlocks.BULLET_PEPPER));
 		this.tag(BlockTags.FENCES).add(keyOf(MNDBlocks.POWDERY_FENCE));
+		// https://github.com/rotgruengelb/my-nethers-delight-refabricated/issues/17
+		//? if >=26.4 {
+		//this.tag(BlockTags.PATHFINDING_DAMAGING).add(keyOf(MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CANE));
+		//?}
 	}
 
 	protected void registerForgeTags() {
