@@ -54,19 +54,19 @@ import net.minecraft.world.level.block.DispenserBlock;
 //import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 //?}
 //? if >=26.4 {
-//import net.minecraft.client.core.registries.BuiltInClientRegistries;
-//import net.minecraft.client.core.registries.ClientRegistries;
-//import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
-//import net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState;
-//import net.minecraft.client.renderer.entity.EntityRendererProvider;
-//import net.minecraft.core.Registry;
-//import net.minecraft.core.registries.BuiltInRegistries;
-//import net.minecraft.resources.ResourceKey;
-//import net.minecraft.world.entity.Entity;
-//import net.minecraft.world.entity.EntityType;
-//import net.minecraft.world.level.block.entity.BlockEntity;
-//import net.minecraft.world.level.block.entity.BlockEntityType;
-//?}
+/*import net.minecraft.client.core.registries.BuiltInClientRegistries;
+import net.minecraft.client.core.registries.ClientRegistries;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
+import net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+*///?}
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import vectorwing.farmersdelight.client.renderer.DefaultStoveRenderer;
@@ -77,7 +77,7 @@ import static folk.sisby.kaleido.api.WrappedConfig.createToml;
 public class MyNethersDelight {
 
 	public static final String MOD_ID = /*$ mod_id*/"mynethersdelight";
-	public static final String MOD_VERSION = /*$ mod_version*/"3.0.0-1.10.4";
+	public static final String MOD_VERSION = /*$ mod_version*/"3.2.0-1.10.4";
 	public static final String MOD_FRIENDLY_NAME = /*$ mod_name*/"My Nether's Delight Refabricated";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 	private static final Platform PLATFORM = createPlatformInstance();
@@ -138,8 +138,8 @@ public class MyNethersDelight {
 		LOGGER.debug("{}: { version: {}; friendly_name: {} }", MOD_ID, MOD_VERSION, MOD_FRIENDLY_NAME);
 
 		//? if >=26.4 {
-		/*registerEntityRenderer(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
-		*///?} else {
+		//registerEntityRenderer(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
+		//?} else {
 		EntityRendererRegistry.register(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
 		//?}
 
@@ -148,7 +148,7 @@ public class MyNethersDelight {
 		//?}
 		//? if >=26.4 {
 		/*registerBlockEntityRenderer(MNDBlockEntityTypes.BLAZIER, BlazeFireRenderer::new);
-		registerBlockEntityRenderer(MNDBlockEntityTypes.MND_SIGN, StandingSignRenderer::new);
+		registerBlockEntityRenderer(MNDBlockEntityTypes.MND_SIGN, SignRenderer::new);
 		registerBlockEntityRenderer(MNDBlockEntityTypes.MND_HSIGN, HangingSignRenderer::new);
 		*///?} else {
 		BlockEntityRenderers.register(MNDBlockEntityTypes.BLAZIER, BlazeFireRenderer::new);

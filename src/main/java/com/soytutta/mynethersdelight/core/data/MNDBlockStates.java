@@ -183,10 +183,12 @@ public class MNDBlockStates extends FabricModelProvider {
 	public void feastBlock(FeastBlock block) {
 		IntegerProperty servingsProperty = block.getServingsProperty();
 		//? if >=1.21.11 {
-		/*this.generator.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
+		/*this.generator.itemModelOutput.accept(block.asItem(), ItemModelUtils.plainModel(ModelLocationUtils.getModelLocation(block.asItem())));
+		this.generator.blockStateOutput.accept(MultiVariantGenerator.dispatch(block)
 				.with(PropertyDispatch.initial(servingsProperty, FeastBlock.FACING)
 						.generate((servings, facing) -> this.feastVariant(block, servings, facing))));
 		*///?} else {
+		this.generator.skipAutoItemBlock(block);
 		this.generator.blockStateOutput.accept(MultiVariantGenerator.multiVariant(block)
 				.with(PropertyDispatch.properties(servingsProperty, FeastBlock.FACING)
 						.generate((servings, facing) -> {
@@ -199,7 +201,6 @@ public class MNDBlockStates extends FabricModelProvider {
 									.with(VariantProperties.Y_ROT, rotation(((int) facing.toYRot() + 180) % 360));
 						})));
 		//?}
-		this.delegateItemModel(block.asItem(), this.resourceBlock(this.blockName(block) + "_stage0"));
 	}
 
 	//? if >=1.21.11 {
@@ -245,14 +246,6 @@ public class MNDBlockStates extends FabricModelProvider {
 		};
 	}
 	*///? }
-
-	private void delegateItemModel(Item item, ResourceLocation model) {
-		//? if >=1.21.11 {
-		//this.generator.itemModelOutput.accept(item, ItemModelUtils.plainModel(model));
-		//?} else {
-		this.generator.delegateItemModel(item, model);
-		//?}
-	}
 
 	private void flatItemModel(Block block, TextureMapping mapping) {
 		Item item = block.asItem();

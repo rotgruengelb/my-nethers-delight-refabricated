@@ -9,14 +9,14 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.WoodType;
 //? if >=26.4 {
-//import net.minecraft.world.level.block.sounds.BlockSoundSets;
+//import net.minecraft.world.level.block.SoundType;
 //?}
 
 public class MNDWoodTypes {
 	//? if >=26.4 {
 	/*public static final WoodType POWDERY = WoodTypeBuilder.copyOf(WoodType.BAMBOO)
-			.blockSoundSet(BlockSoundSets.BAMBOO_WOOD)
-			.hangingSignBlockSoundSet(BlockSoundSets.BAMBOO_WOOD_HANGING_SIGN)
+			.blockSoundSet(SoundType.BAMBOO_WOOD)
+			.hangingSignBlockSoundSet(SoundType.BAMBOO_WOOD_HANGING_SIGN)
 			.fenceGateCloseSound(SoundEvents.BAMBOO_WOOD_FENCE_GATE_CLOSE)
 			.fenceGateOpenSound(SoundEvents.BAMBOO_WOOD_FENCE_GATE_OPEN)
 			.build(MyNethersDelight.id("powdery"), BlockSetType.BAMBOO);
