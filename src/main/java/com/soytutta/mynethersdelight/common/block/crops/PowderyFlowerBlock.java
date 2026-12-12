@@ -174,7 +174,7 @@ public class PowderyFlowerBlock extends BushBlock implements BonemealableBlock {
         if (!state.is(this)) return;
 
         int i = state.getValue(AGE);
-        if (i < MAX_AGE) {
+        if (i < MAX_AGE && random.nextInt(5) == 0) {
             int newAge = i + 1;
             BlockState blockstate = state.setValue(AGE, newAge);
             if (newAge == MAX_AGE) {
