@@ -25,8 +25,8 @@ import java.util.Optional;
 
 public class PoachingFailureRegistry {
 	//? if >=26.4 {
-	/*private static final SoundEvent WOLF_HOWL = SoundEvents.WOLF_SOUNDS.get(net.minecraft.world.entity.animal.WolfSoundVariants.SoundSet.CLASSIC).adultSounds().whineSound().orElseThrow().value();
-	private static final SoundEvent WOLF_GROWL = SoundEvents.WOLF_SOUNDS.get(net.minecraft.world.entity.animal.WolfSoundVariants.SoundSet.CLASSIC).adultSounds().growlSound().orElseThrow().value();
+	/*private static final SoundEvent WOLF_HOWL = SoundEvents.WOLF_SOUNDS.get(net.minecraft.world.entity.animal.WolfSoundVariants.SoundSet.CLASSIC).whineSound().orElseThrow().value();
+	private static final SoundEvent WOLF_GROWL = SoundEvents.WOLF_SOUNDS.get(net.minecraft.world.entity.animal.WolfSoundVariants.SoundSet.CLASSIC).growlSound().orElseThrow().value();
 	*///? } else if >=1.21.11 {
 	/*private static final SoundEvent WOLF_HOWL = SoundEvents.WOLF_SOUNDS.get(net.minecraft.world.entity.animal.WolfSoundVariants.SoundSet.CLASSIC).whineSound().value();
 	private static final SoundEvent WOLF_GROWL = SoundEvents.WOLF_SOUNDS.get(net.minecraft.world.entity.animal.WolfSoundVariants.SoundSet.CLASSIC).growlSound().value();

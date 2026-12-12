@@ -191,8 +191,8 @@ public class MNDItems {
 	private static Item.Properties striderRockProperties() {
 		Item.Properties properties = new Item.Properties().stacksTo(16).fireResistant();
 		//? if >=26.4 {
-		/*properties.dispensed(STRIDER_ROCK_DISPENSE_BEHAVIOR);
-		*///?}
+		//properties.dispensed(STRIDER_ROCK_DISPENSE_BEHAVIOR);
+		//?}
 		return properties;
 	}
 

@@ -73,8 +73,8 @@ public class StriderRockEntity extends ThrowableItemProjectile {
         super.onHit(result);
         if (!this.level().isClientSide) {
             //? if >=26.4 {
-            /*this.playSound(SoundEvents.STONE.breakSound().orElseThrow(), 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
-            *///?} else {
+            //this.playSound(SoundEvents.STONE.breakSound().orElseThrow(), 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
+            //?} else {
             this.playSound(SoundEvents.STONE_BREAK, 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
             //?}
             boolean striderSpawned = false;

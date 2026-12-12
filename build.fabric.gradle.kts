@@ -3,6 +3,8 @@ plugins {
 	id("dev.kikugie.loom-back-compat")
 }
 
+import org.gradle.api.file.DuplicatesStrategy
+
 platform {
 	loader = "fabric"
 	dependencies {
@@ -63,15 +65,31 @@ loom {
 	}
 }
 
-if (sc.active?.project == project.path) {
+if (sc.current.isActive) {
 	sourceSets.main {
 		java.exclude("**/generated/stonecutter/**")
 	}
+	val sharedResources = rootProject.file("src/main/resources")
+	val resourceDirs = sourceSets.getByName("main").resources
+	resourceDirs.setSrcDirs(resourceDirs.srcDirs.filter { it != sharedResources })
 }
 
 tasks.processResources {
 	if (sc.current.parsed >= "26.3") {
 		exclude("data/mynethersdelight/worldgen/configured_feature/**")
+	}
+
+	if (sc.current.isActive) {
+		val sharedResources = rootProject.file("src/main/resources")
+		val versionResources = layout.projectDirectory.dir("src/main/resources").asFile
+
+		duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+
+		from(sharedResources) {
+			versionResources.walkTopDown().filter { it.isFile }.forEach { file ->
+				exclude(file.relativeTo(versionResources).invariantSeparatorsPath)
+			}
+		}
 	}
 }
 
