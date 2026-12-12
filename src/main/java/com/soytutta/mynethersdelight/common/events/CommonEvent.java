@@ -68,6 +68,7 @@ public class CommonEvent {
 
 	@Nullable
 	public static PoachingOutcome evaluatePoaching(LivingEntity entity, DamageSource damageSource) {
+		if (!MNDConfiguration.enablePoachingEffect()) return null;
 		if (entity.level().isClientSide) return null;
 		if (!(entity instanceof Mob mob)) return null;
 		if (damageSource == null) return null;
