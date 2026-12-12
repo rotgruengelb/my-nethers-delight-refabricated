@@ -210,16 +210,14 @@ public class PowderyFlowerBlock extends BushBlock implements BonemealableBlock {
         if (!level.isClientSide && entity instanceof LivingEntity && entity.getType() != EntityType.PANDA && entity.getType() != EntityType.BEE) {
             entity.makeStuckInBlock(state, new Vec3(0.8F, 0.75F, 0.8F));
 
-            if (entity.xOld != entity.getX() || entity.zOld != entity.getZ()) {
-                int currentPressure = state.getValue(PRESSURE);
-                if (currentPressure < 2) {
-                    level.setBlock(pos, state.setValue(PRESSURE, currentPressure + 1), 2);
-                }
-                level.scheduleTick(pos, this, 1);
+            int currentPressure = state.getValue(PRESSURE);
+            if (currentPressure < 2) {
+                level.setBlock(pos, state.setValue(PRESSURE, currentPressure + 1), 2);
+            }
+            level.scheduleTick(pos, this, 1);
 
-                if (state.getValue(LIT)) {
-                    explodeAndReset(level, pos, state);
-                }
+            if (state.getValue(LIT)) {
+                explodeAndReset(level, pos, state);
             }
         }
     }
