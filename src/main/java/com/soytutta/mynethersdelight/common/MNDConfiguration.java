@@ -10,6 +10,7 @@ import static com.soytutta.mynethersdelight.MyNethersDelight.CONFIG;
 public final class MNDConfiguration extends WrappedConfig {
 	public Settings settings = new Settings();
 	public Farming farming = new Farming();
+	public Poaching poaching = new Poaching();
 
 	public MNDConfiguration() {
 	}
@@ -46,6 +47,18 @@ public final class MNDConfiguration extends WrappedConfig {
 		return CONFIG.settings.enableForceInjectLoot;
 	}
 
+	public static boolean enablePoachingInEnchantingTable() {
+		return CONFIG.poaching.enablePoachingInEnchantingTable;
+	}
+
+	public static boolean enablePoachingInVillagerTrades() {
+		return CONFIG.poaching.enablePoachingInVillagerTrades;
+	}
+
+	public static boolean enablePoachingEffect() {
+		return CONFIG.poaching.enablePoachingEffect;
+	}
+
 	public static class Settings implements Section {
 		@Comment("Allows Piglins to barter food items and Strider Rocks from this mod." + "Special hunting-related trades are not affected.")
 		public boolean enablePiglinFoodTrades = true;
@@ -76,5 +89,16 @@ public final class MNDConfiguration extends WrappedConfig {
 		@Comment("Horizontal radius that Resurgent Soil Farmland searches for valid heat sources." + "Vertical range is half this value. Set to 0 to disable heat hydration." + "Range: 0 ~ 16.")
 		@IntegerRange(min = 0, max = 16)
 		public int resurgentFarmlandHeatSearchRadius = 7;
+	}
+
+	public static class Poaching implements Section {
+		@Comment("Allows the Curse of Poaching to appear when enchanting at an Enchanting Table.")
+		public boolean enablePoachingInEnchantingTable = true;
+
+		@Comment("Allows the Curse of Poaching to be offered by Villager trades.")
+		public boolean enablePoachingInVillagerTrades = true;
+
+		@Comment("Allows the Curse of Poaching to take effect on weapons that already carry it." + "Disabling stops its hunting behavior, extra loot and weapon penalty.")
+		public boolean enablePoachingEffect = true;
 	}
 }

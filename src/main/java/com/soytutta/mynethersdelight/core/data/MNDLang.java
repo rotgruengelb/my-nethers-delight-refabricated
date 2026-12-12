@@ -109,6 +109,15 @@ public class MNDLang extends FabricLanguageProvider {
 		safeAdd(translationBuilder, "mynethersdelight.configuration.settings.tooltip", "Configure general gameplay settings.");
 		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePiglinFoodTrades", "Enable Piglin Food Trades");
 		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePiglinFoodTrades.tooltip", "Allows Piglins to barter food items and Strider Rocks from this mod. Special hunting-related trades are not affected.");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.poaching", "Poaching");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.poaching.button", "Poaching");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.poaching.tooltip", "Configure how the Curse of Poaching can be obtained and how it behaves.");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePoachingInEnchantingTable", "Enable Poaching In Enchanting Table");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePoachingInEnchantingTable.tooltip", "Allows the Curse of Poaching to appear when enchanting at an Enchanting Table.");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePoachingInVillagerTrades", "Enable Poaching In Villager Trades");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePoachingInVillagerTrades.tooltip", "Allows the Curse of Poaching to be offered by Villager trades.");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePoachingEffect", "Enable Poaching Effect");
+		safeAdd(translationBuilder, "mynethersdelight.configuration.enablePoachingEffect.tooltip", "Allows the Curse of Poaching to take effect on weapons that already carry it. Disabling stops its hunting behavior, extra loot and weapon penalty.");
 		safeAdd(translationBuilder, "mynethersdelight.configuration.piglinFoodTradeChance", "Piglin Food Trade Chance");
 		safeAdd(translationBuilder, "mynethersdelight.configuration.piglinFoodTradeChance.tooltip", "The chance that a Piglin barter gives food or Strider Rocks from this mod. Uses a decimal percentage: 0.25 means 25%.");
 		safeAdd(translationBuilder, "mynethersdelight.configuration.enableFrogMagmaCakeBehavior", "Enable Frog Magma Cake Behavior");
