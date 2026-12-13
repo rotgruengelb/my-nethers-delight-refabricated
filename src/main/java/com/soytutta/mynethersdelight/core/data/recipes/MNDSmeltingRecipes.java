@@ -8,8 +8,8 @@ import com.soytutta.mynethersdelight.common.registry.MNDItems;
 import com.soytutta.mynethersdelight.common.tag.MNDTags;
 // 26.2 split the criterion package into the triggers and the predicates.
 //? if >=26.2 {
-//import net.minecraft.advancements.triggers.InventoryChangeTrigger;
-//?} else {
+/*import net.minecraft.advancements.triggers.InventoryChangeTrigger;
+*///?} else {
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 //?}
 import net.minecraft.data.recipes.RecipeBuilder;

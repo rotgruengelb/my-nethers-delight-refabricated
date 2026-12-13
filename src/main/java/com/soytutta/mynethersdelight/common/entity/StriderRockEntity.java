@@ -17,8 +17,8 @@ import net.minecraft.world.entity.projectile.ThrowableItemProjectile;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 //? if >=26.1.2 {
-//import net.minecraft.world.item.ItemStackTemplate;
-//?}
+/*import net.minecraft.world.item.ItemStackTemplate;
+*///?}
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
@@ -50,8 +50,8 @@ public class StriderRockEntity extends ThrowableItemProjectile {
         ItemStack entityStack = new ItemStack(this.getDefaultItem());
         if (id == 3) {
             //? if >=26.1.2 {
-            //ParticleOptions iparticledata = new ItemParticleOption(ParticleTypes.ITEM, ItemStackTemplate.fromNonEmptyStack(entityStack));
-            //?} else {
+            /*ParticleOptions iparticledata = new ItemParticleOption(ParticleTypes.ITEM, ItemStackTemplate.fromNonEmptyStack(entityStack));
+            *///?} else {
             ParticleOptions iparticledata = new ItemParticleOption(ParticleTypes.ITEM, entityStack);
             //?}
 
@@ -73,8 +73,8 @@ public class StriderRockEntity extends ThrowableItemProjectile {
         super.onHit(result);
         if (!this.level().isClientSide) {
             //? if >=26.4 {
-            //this.playSound(SoundEvents.STONE.breakSound().orElseThrow(), 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
-            //?} else {
+            /*this.playSound(SoundEvents.STONE.breakSound().orElseThrow(), 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
+            *///?} else {
             this.playSound(SoundEvents.STONE_BREAK, 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
             //?}
             boolean striderSpawned = false;
@@ -89,8 +89,8 @@ public class StriderRockEntity extends ThrowableItemProjectile {
                     if (strider != null) {
                         strider.setAge(-24000);
                         //? if >=1.21.11 {
-                        //strider.snapTo(this.getX(), this.getY(), this.getZ(), this.getYRot(), 0.0F);
-                        //?} else {
+                        /*strider.snapTo(this.getX(), this.getY(), this.getZ(), this.getYRot(), 0.0F);
+                        *///?} else {
                         strider.moveTo(this.getX(), this.getY(), this.getZ(), this.getYRot(), 0.0F);
                         //?}
                         this.level().addFreshEntity(strider);

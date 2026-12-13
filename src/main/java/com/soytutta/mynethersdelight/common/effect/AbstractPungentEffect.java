@@ -34,8 +34,8 @@ public abstract class AbstractPungentEffect extends MobEffect {
 
     private boolean hasFireProtectionArmor(LivingEntity entity) {
         //? if >=1.21.11 {
-        //Registry<Enchantment> enchantmentRegistry = entity.level().registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
-        //?} else {
+        /*Registry<Enchantment> enchantmentRegistry = entity.level().registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
+        *///?} else {
         Registry<Enchantment> enchantmentRegistry = entity.level().registryAccess().registryOrThrow(Registries.ENCHANTMENT);
         //?}
 

@@ -22,8 +22,8 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.Entity;
 //? if >=1.21.11 {
-//import net.minecraft.world.entity.InsideBlockEffectApplier;
-//?}
+/*import net.minecraft.world.entity.InsideBlockEffectApplier;
+*///?}
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
@@ -91,8 +91,8 @@ public class PowderyCaneBlock extends BushBlock implements BonemealableBlock {
 
     @Override
     //? if >=1.21.11 {
-    //protected ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state, boolean includeData) {
-    //?} else {
+    /*protected ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state, boolean includeData) {
+    *///?} else {
     public ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state) {
     //?}
         if (state.getValue(AGE) == 0) {
@@ -106,8 +106,8 @@ public class PowderyCaneBlock extends BushBlock implements BonemealableBlock {
     @SuppressWarnings("deprecation")
     public VoxelShape getShape(BlockState state, BlockGetter worldIn, BlockPos pos, CollisionContext context) {
         //? if >=1.21.11 {
-        //Vec3 vec3 = state.getOffset(pos);
-        //?} else {
+        /*Vec3 vec3 = state.getOffset(pos);
+        *///?} else {
         Vec3 vec3 = state.getOffset(worldIn, pos);
         //?}
         return SHAPE.move(vec3.x, vec3.y, vec3.z);
@@ -289,8 +289,8 @@ public class PowderyCaneBlock extends BushBlock implements BonemealableBlock {
     //?}
 
     //? if >=1.21.11 {
-    //protected InteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
-    //?} else {
+    /*protected InteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
+    *///?} else {
     protected net.minecraft.world.ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
     //?}
         int i = state.getValue(AGE);

@@ -19,8 +19,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 //? if >=1.21.11 {
-//import net.minecraft.world.item.component.TooltipDisplay;
-//?}
+/*import net.minecraft.world.item.component.TooltipDisplay;
+*///?}
 import net.minecraft.world.level.Level;
 import vectorwing.farmersdelight.common.Configuration;
 import vectorwing.farmersdelight.common.item.ConsumableItem;

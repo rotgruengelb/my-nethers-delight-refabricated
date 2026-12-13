@@ -14,8 +14,8 @@ import net.fabricmc.fabric.api.recipe.v1.ingredient.DefaultCustomIngredients;
 import net.fabricmc.fabric.api.tag.convention.v2.ConventionalItemTags;
 // 26.2 split the criterion package into the triggers and the predicates.
 //? if >=26.2 {
-//import net.minecraft.advancements.triggers.InventoryChangeTrigger;
-//?} else {
+/*import net.minecraft.advancements.triggers.InventoryChangeTrigger;
+*///?} else {
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 //?}
 import net.minecraft.data.recipes.RecipeCategory;
@@ -527,8 +527,8 @@ public class MNDCraftingRecipes {
 		shapeless(RecipeCategory.MISC, MNDItems.BURNT_ROLL)
 				.requires(Items.MAGMA_CREAM)
 				//? if >=26.1.2 {
-				//.requires(ConventionalItemTags.RAW_MEAT_FOODS)
-				//?} else {
+				/*.requires(ConventionalItemTags.RAW_MEAT_FOODS)
+				*///?} else {
 				.requires(ConventionalTags.FOODS_RAW_MEATS)
 				//?}
 				.unlockedBy("has_magma_cream", InventoryChangeTrigger.TriggerInstance.hasItems(Items.MAGMA_CREAM))

@@ -38,8 +38,8 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.Entity;
 //? if >=1.21.11 {
-//import net.minecraft.world.entity.InsideBlockEffectApplier;
-//?}
+/*import net.minecraft.world.entity.InsideBlockEffectApplier;
+*///?}
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.player.Player;
@@ -48,15 +48,15 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.TooltipFlag;
 //? if >=1.21.11 {
-//import net.minecraft.world.item.component.TooltipDisplay;
-//?}
+/*import net.minecraft.world.item.component.TooltipDisplay;
+*///?}
 import net.minecraft.world.item.component.BlockItemStateProperties;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.level.BlockGetter;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.redstone.Orientation;
-//?}
+/*import net.minecraft.world.level.redstone.Orientation;
+*///?}
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
@@ -157,8 +157,8 @@ public class BlazierBlock extends BaseEntityBlock {
     public static final EnumProperty<HeatLevel> HEAT = EnumProperty.create("heat", HeatLevel.class);
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
     //? if >=1.21.11 {
-    //public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
-    //?} else {
+    /*public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
+    *///?} else {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     //?}
 
@@ -317,8 +317,8 @@ public class BlazierBlock extends BaseEntityBlock {
             entity.hurt(level.damageSources().campfire(), damage);
         }
         //? if >=1.21.11 {
-        //super.entityInside(state, level, pos, entity, applier, isInside);
-        //?} else {
+        /^super.entityInside(state, level, pos, entity, applier, isInside);
+        ^///?} else {
         super.entityInside(state, level, pos, entity);
         //?}
     }
@@ -329,8 +329,8 @@ public class BlazierBlock extends BaseEntityBlock {
             entity.hurt(level.damageSources().campfire(), damage);
         }
         //? if >=1.21.11 {
-        //super.entityInside(state, level, pos, entity, applier, isInside);
-        //?} else {
+        /*super.entityInside(state, level, pos, entity, applier, isInside);
+        *///?} else {
         super.entityInside(state, level, pos, entity);
         //?}
     }
@@ -387,8 +387,8 @@ public class BlazierBlock extends BaseEntityBlock {
 
     @Override
     //? if >=1.21.11 {
-    //protected ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state, boolean includeData) {
-    //?} else {
+    /*protected ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state, boolean includeData) {
+    *///?} else {
     public ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state) {
     //?}
         ItemStack stack = new ItemStack(MNDItems.BLAZIER);

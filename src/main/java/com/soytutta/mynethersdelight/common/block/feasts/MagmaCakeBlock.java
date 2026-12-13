@@ -27,8 +27,8 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.ScheduledTickAccess;
-//?}
+/*import net.minecraft.world.level.ScheduledTickAccess;
+*///?}
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
@@ -37,8 +37,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.block.state.properties.EnumProperty;
-//?} else {
+/*import net.minecraft.world.level.block.state.properties.EnumProperty;
+*///?} else {
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 //?}
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
@@ -65,8 +65,8 @@ public class MagmaCakeBlock extends Block {
     public static final DirectionProperty SECOND_CAKE_FACING = DirectionProperty.create("second_facing", Direction.Plane.HORIZONTAL);
     //?}
     //? if >=1.21.11 {
-    //public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
-    //?} else {
+    /*public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
+    *///?} else {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     //?}
     public static final IntegerProperty BITES = IntegerProperty.create("bites", 0, 6);
@@ -184,8 +184,8 @@ public class MagmaCakeBlock extends Block {
     }
     @Override
     //? if >=1.21.11 {
-    //public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-    //?} else {
+    /*public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    *///?} else {
     public net.minecraft.world.ItemInteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
     //?}
         if (heldStack.is(MNDItems.MAGMA_CAKE)) {
@@ -214,16 +214,16 @@ public class MagmaCakeBlock extends Block {
     }
 
     //? if >=1.21.11 {
-    //protected InteractionResult secondCake(Level level, BlockPos pos, BlockState state, Player player) {
-    //?} else {
+    /*protected InteractionResult secondCake(Level level, BlockPos pos, BlockState state, Player player) {
+    *///?} else {
     protected net.minecraft.world.ItemInteractionResult secondCake(Level level, BlockPos pos, BlockState state, Player player) {
     //?}
         return secondCake(level, pos, state, player, player.getMainHandItem());
     }
 
     //? if >=1.21.11 {
-    //protected InteractionResult secondCake(Level level, BlockPos pos, BlockState state, Player player, ItemStack heldStack) {
-    //?} else {
+    /*protected InteractionResult secondCake(Level level, BlockPos pos, BlockState state, Player player, ItemStack heldStack) {
+    *///?} else {
     protected net.minecraft.world.ItemInteractionResult secondCake(Level level, BlockPos pos, BlockState state, Player player, ItemStack heldStack) {
     //?}
         Direction direction = player.getDirection().getOpposite();
@@ -240,8 +240,8 @@ public class MagmaCakeBlock extends Block {
         return MNDItemResults.PASS;
     }
     //? if >=1.21.11 {
-    //protected InteractionResult cutSlice(Level level, BlockPos pos, BlockState state, Player player) {
-    //?} else {
+    /*protected InteractionResult cutSlice(Level level, BlockPos pos, BlockState state, Player player) {
+    *///?} else {
     protected net.minecraft.world.ItemInteractionResult cutSlice(Level level, BlockPos pos, BlockState state, Player player) {
     //?}
         int bites = state.getValue(BITES);

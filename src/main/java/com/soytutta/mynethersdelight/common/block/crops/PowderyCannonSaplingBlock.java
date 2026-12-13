@@ -14,8 +14,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.ScheduledTickAccess;
-//?}
+/*import net.minecraft.world.level.ScheduledTickAccess;
+*///?}
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.*;
@@ -49,8 +49,8 @@ public class PowderyCannonSaplingBlock extends Block implements BonemealableBloc
 
     protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         //? if >=1.21.11 {
-		//Vec3 vec3 = state.getOffset(pos);
-		//?} else {
+		/*Vec3 vec3 = state.getOffset(pos);
+		*///?} else {
 		Vec3 vec3 = state.getOffset(level, pos);
 		//?}
         return SAPLING_SHAPE.move(vec3.x, vec3.y, vec3.z);
@@ -92,8 +92,8 @@ public class PowderyCannonSaplingBlock extends Block implements BonemealableBloc
 
     @Override
     //? if >=1.21.11 {
-    //protected ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state, boolean includeData) {
-    //?} else {
+    /*protected ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state, boolean includeData) {
+    *///?} else {
     public ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state) {
     //?}
         return new ItemStack(MNDItems.POWDER_CANNON);

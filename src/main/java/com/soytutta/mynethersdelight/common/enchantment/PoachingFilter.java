@@ -20,8 +20,8 @@ public final class PoachingFilter {
 
 	public static boolean isPoaching(EnchantmentInstance instance) {
 		//? if >=1.21.11 {
-		//return isPoaching(instance.enchantment());
-		//?} else {
+		/*return isPoaching(instance.enchantment());
+		*///?} else {
 		return isPoaching(instance.enchantment);
 		//?}
 	}

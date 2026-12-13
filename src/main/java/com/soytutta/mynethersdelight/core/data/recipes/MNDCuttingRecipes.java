@@ -160,8 +160,8 @@ public class MNDCuttingRecipes {
 
 	private static void saveCutting(RecipeOutput output, String id, CuttingBoardRecipeBuilder builder) {
 		//? if >=1.21.11 {
-		//builder.save(output, ResourceKey.create(Registries.RECIPE, ResourceLocation.parse(id)));
-		//? } else {
+		/*builder.save(output, ResourceKey.create(Registries.RECIPE, ResourceLocation.parse(id)));
+		*///? } else {
 		builder.build(output, id);
 		//?}
 	}

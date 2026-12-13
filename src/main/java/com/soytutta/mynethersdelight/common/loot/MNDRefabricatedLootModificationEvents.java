@@ -54,8 +54,8 @@ import net.minecraft.world.level.storage.loot.predicates.InvertedLootItemConditi
 //? if <26.3 {
 import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
 //?} else {
-//import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
-//?}
+/*import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
+*///?}
 import net.minecraft.world.level.storage.loot.predicates.LootItemEntityPropertyCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceWithEnchantedBonusCondition;
@@ -332,16 +332,16 @@ public class MNDRefabricatedLootModificationEvents {
 
 	private static ItemPredicate.Builder knifePredicate(HolderLookup.Provider registries) {
 		//? if >=1.21.11 {
-		//return ItemPredicate.Builder.item().of(registries.lookupOrThrow(Registries.ITEM), MNDModTags.KNIVES);
-		//?} else {
+		/*return ItemPredicate.Builder.item().of(registries.lookupOrThrow(Registries.ITEM), MNDModTags.KNIVES);
+		*///?} else {
 		return ItemPredicate.Builder.item().of(MNDModTags.KNIVES);
 		//?}
 	}
 
 	private static EntityPredicate.Builder entityOf(HolderLookup.Provider registries, EntityType<?> type) {
 		//? if >=1.21.11 {
-		//return EntityPredicate.Builder.entity().of(registries.lookupOrThrow(Registries.ENTITY_TYPE), type);
-		//?} else {
+		/*return EntityPredicate.Builder.entity().of(registries.lookupOrThrow(Registries.ENTITY_TYPE), type);
+		*///?} else {
 		return EntityPredicate.Builder.entity().of(type);
 		//?}
 	}

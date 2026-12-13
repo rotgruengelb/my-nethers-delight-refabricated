@@ -11,14 +11,14 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 //? if >=26.4 {
-//import net.minecraft.core.HolderGetter;
-//?}
+/*import net.minecraft.core.HolderGetter;
+*///?}
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.component.DataComponentMap;
 import net.minecraft.core.component.DataComponents;
 //? if >=1.21.11 {
-//import net.minecraft.core.component.DataComponentGetter;
-//?}
+/*import net.minecraft.core.component.DataComponentGetter;
+*///?}
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.nbt.CompoundTag;
@@ -121,8 +121,8 @@ BlazierBlockEntity extends BlockEntity implements Clearable {
 
                 if (be.cookingProgress[i] >= be.cookingTime[i]) {
                     //? if >=26.1.2 {
-                    //ItemStack result = recipe.get().value().assemble(input);
-                    //?} else {
+                    /*ItemStack result = recipe.get().value().assemble(input);
+                    *///?} else {
                     ItemStack result = recipe.get().value().assemble(input, level.registryAccess());
                     //?}
                     if (result.isItemEnabled(level.enabledFeatures())) {
@@ -310,8 +310,8 @@ BlazierBlockEntity extends BlockEntity implements Clearable {
         };
         return (int) Math.max(1,
 			//? if >=1.21.11 {
-			//recipe.cookingTime()
-			//? } else {
+			/*recipe.cookingTime()
+			*///? } else {
 			recipe.getCookingTime()
 			//?}
             * modeMultiplier
@@ -481,8 +481,8 @@ BlazierBlockEntity extends BlockEntity implements Clearable {
 
     @Override
     //? if >=1.21.11 {
-    //protected void applyImplicitComponents(DataComponentGetter input) {
-    //?} else {
+    /*protected void applyImplicitComponents(DataComponentGetter input) {
+    *///?} else {
     protected void applyImplicitComponents(BlockEntity.DataComponentInput input) {
     //?}
         super.applyImplicitComponents(input);

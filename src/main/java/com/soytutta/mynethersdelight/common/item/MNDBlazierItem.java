@@ -11,8 +11,8 @@ import net.minecraft.world.item.component.BlockItemStateProperties;
 import net.minecraft.world.level.block.Block;
 
 //? if >=1.21.11 {
-//import net.minecraft.world.item.component.TooltipDisplay;
-//?}
+/*import net.minecraft.world.item.component.TooltipDisplay;
+*///?}
 
 import java.util.List;
 import java.util.function.Consumer;

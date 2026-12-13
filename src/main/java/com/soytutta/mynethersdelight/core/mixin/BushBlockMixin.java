@@ -13,8 +13,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
 //? if >=1.21.11 {
-//import net.minecraft.world.level.block.VegetationBlock;
-//?} else {
+/*import net.minecraft.world.level.block.VegetationBlock;
+*///?} else {
 import net.minecraft.world.level.block.BushBlock;
 //?}
 

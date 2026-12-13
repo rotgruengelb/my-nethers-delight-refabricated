@@ -15,8 +15,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.ItemTags;
 //? if >=26.2 {
 
-//import net.minecraft.tags.BlockItemTags;
-//?}
+/*import net.minecraft.tags.BlockItemTags;
+*///?}
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
@@ -74,8 +74,8 @@ public class MNDItemTags extends FabricTagProvider.ItemTagProvider {
 		this.tag(MNDTags.BLOCK_OF_POWDERY).addTag(MNDTags.Items.POWDERY_BLOCKS);
 
 		//? if >=1.21.11 {
-		//this.tag(MNDTags.STOVE_SOUL_FUEL).addTag(ItemTags.SOUL_FIRE_BASE_BLOCKS);
-		//?} else {
+		/*this.tag(MNDTags.STOVE_SOUL_FUEL).addTag(ItemTags.SOUL_FIRE_BASE_BLOCKS);
+		*///?} else {
 		this.getOrCreateTagBuilder(MNDTags.STOVE_SOUL_FUEL).forceAddTag(ItemTags.SOUL_FIRE_BASE_BLOCKS);
 		//?}
 		this.tag(MNDTags.STOVE_FIRE_FUEL).addTag(MNDTags.HOT_SPICE).add(keyOf(Items.BLAZE_ROD, Items.FIRE_CHARGE, Items.MAGMA_CREAM, Items.MAGMA_BLOCK));

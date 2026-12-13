@@ -7,8 +7,8 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 
 //? if >=1.21.11 {
-//import net.minecraft.world.item.crafting.CustomRecipe;
-//?} else {
+/*import net.minecraft.world.item.crafting.CustomRecipe;
+*///?} else {
 import net.minecraft.world.item.crafting.SimpleCraftingRecipeSerializer;
 //?}
 

@@ -18,8 +18,8 @@ import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.world.item.crafting.Recipe;
 *///?}
 //? if >=26.3 {
-//import vectorwing.farmersdelight.data.Recipes;
-//?}
+/*import vectorwing.farmersdelight.data.Recipes;
+*///?}
 
 import java.util.concurrent.CompletableFuture;
 
@@ -58,7 +58,7 @@ public class MNDRecipes extends FabricRecipeProvider {
 	}
 
 	//? if >=26.3 {
-	
+
 	/*public static RecipeProvider createReloadableRecipeProvider(BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
 		return new RecipeProvider(recipes, advancements) {
 			@Override

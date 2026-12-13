@@ -14,11 +14,11 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.BlockItemStateProperties;
 import net.minecraft.world.item.crafting.RecipeHolder;
 //? if >=1.21.11 {
-//import net.minecraft.world.item.crafting.display.SlotDisplay;
-//?}
+/*import net.minecraft.world.item.crafting.display.SlotDisplay;
+*///?}
 //? if >=26.1.2 {
-//import net.minecraft.world.item.ItemStackTemplate;
-//?}
+/*import net.minecraft.world.item.ItemStackTemplate;
+*///?}
 
 import java.util.ArrayList;
 import java.util.List;
@@ -32,9 +32,9 @@ public class BlazierTemperatureRecipeExtension
         List<SlotDisplay> displays = new ArrayList<>();
         for (ItemStack stack : ingredientStacks(recipeHolder.value())) {
             //? if >=26.1.2 {
-            
-            //displays.add(new SlotDisplay.ItemStackSlotDisplay(ItemStackTemplate.fromNonEmptyStack(stack)));
-            //?} else {
+
+            /^displays.add(new SlotDisplay.ItemStackSlotDisplay(ItemStackTemplate.fromNonEmptyStack(stack)));
+            ^///?} else {
             displays.add(new SlotDisplay.ItemStackSlotDisplay(stack));
             //?}
         }
@@ -43,8 +43,8 @@ public class BlazierTemperatureRecipeExtension
     *///? }
 
     //? if >=1.21.11 {
-    //private static List<ItemStack> ingredientStacks(BlazierTemperatureRecipe recipe) {
-    //? } else {
+    /*private static List<ItemStack> ingredientStacks(BlazierTemperatureRecipe recipe) {
+    *///? } else {
     private static List<ItemStack> ingredientStacks(BlazierTemperatureRecipe recipe) {
     //?}
         List<ItemStack> blazierInputs = new ArrayList<>();

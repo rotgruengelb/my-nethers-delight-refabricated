@@ -9,8 +9,8 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.WoodType;
 //? if >=26.4 {
-//import net.minecraft.world.level.block.SoundType;
-//?}
+/*import net.minecraft.world.level.block.SoundType;
+*///?}
 
 public class MNDWoodTypes {
 	//? if >=26.4 {

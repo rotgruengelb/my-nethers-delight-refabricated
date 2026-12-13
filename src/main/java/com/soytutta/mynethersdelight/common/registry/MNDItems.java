@@ -14,8 +14,8 @@ import com.soytutta.mynethersdelight.common.utility.MNDFoodValues;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
 //? if >=26.4 {
-//import net.minecraft.core.dispenser.DispenseBehavior;
-//?}
+/*import net.minecraft.core.dispenser.DispenseBehavior;
+*///?}
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -44,8 +44,8 @@ import vectorwing.farmersdelight.common.item.PopsicleItem;
 
 import java.util.function.Function;
 //? if >=26.4 {
-//import java.util.List;
-//?}
+/*import java.util.List;
+*///?}
 
 public class MNDItems {
 	public static final Item BLAZIER = register("blazier", namedAfterBlock(MNDBlocks.BLAZIER_BLOCK), p -> new MNDBlazierItem(MNDBlocks.BLAZIER_BLOCK, p));
@@ -191,23 +191,23 @@ public class MNDItems {
 	private static Item.Properties striderRockProperties() {
 		Item.Properties properties = new Item.Properties().stacksTo(16).fireResistant();
 		//? if >=26.4 {
-		//properties.dispensed(STRIDER_ROCK_DISPENSE_BEHAVIOR);
-		//?}
+		/*properties.dispensed(STRIDER_ROCK_DISPENSE_BEHAVIOR);
+		*///?}
 		return properties;
 	}
 
 	private static Item.Properties blockItem() {
 		//? if >=1.21.11 {
-		//return new Item.Properties().useBlockDescriptionPrefix();
-		//?} else {
+		/*return new Item.Properties().useBlockDescriptionPrefix();
+		*///?} else {
 		return new Item.Properties();
 		//?}
 	}
 
 	private static Item.Properties namedAfterBlock(Block block) {
 		//? if >=1.21.11 {
-		//return new Item.Properties().overrideDescription(block.getDescriptionId());
-		//?} else {
+		/*return new Item.Properties().overrideDescription(block.getDescriptionId());
+		*///?} else {
 		return new Item.Properties();
 		//?}
 	}
@@ -218,16 +218,16 @@ public class MNDItems {
 
 	private static Item placeableItem(Block block, Item.Properties properties) {
 		//? if >=1.21.11 {
-		//return new BlockItem(block, properties);
-		//?} else {
+		/*return new BlockItem(block, properties);
+		*///?} else {
 		return new PlaceableItem(block, properties);
 		//?}
 	}
 
 	private static Item standingAndWallItem(Block standing, Block wall, Item.Properties properties) {
 		//? if >=1.21.11 {
-		//return new StandingAndWallBlockItem(standing, wall, Direction.DOWN, properties);
-		//?} else {
+		/*return new StandingAndWallBlockItem(standing, wall, Direction.DOWN, properties);
+		*///?} else {
 		return new StandingAndWallBlockItem(standing, wall, properties, Direction.DOWN);
 		//?}
 	}
@@ -235,26 +235,26 @@ public class MNDItems {
 	private static Item signItem(Item.Properties properties, Block standing, Block wall) {
 		//? if >=26.3 {
 
-		//return new StandingAndWallBlockItem(standing, wall, Direction.DOWN, properties);
-		//?} else if >=1.21.11 {
-		//return new SignItem(standing, wall, properties);
-		//?} else {
+		/*return new StandingAndWallBlockItem(standing, wall, Direction.DOWN, properties);
+		*///?} else if >=1.21.11 {
+		/*return new SignItem(standing, wall, properties);
+		*///?} else {
 		return new SignItem(properties, standing, wall, Direction.DOWN);
 		//?}
 	}
 
 	private static Item popsicleItem(Item.Properties properties) {
 		//? if >=1.21.11 {
-		//return new ConsumableItem(properties);
-		//?} else {
+		/*return new ConsumableItem(properties);
+		*///?} else {
 		return new PopsicleItem(properties);
 		//?}
 	}
 
 	private static Item itemNameBlockItem(Block block, Item.Properties properties) {
 		//? if >=1.21.11 {
-		//return new BlockItem(block, properties.useItemDescriptionPrefix());
-		//?} else {
+		/*return new BlockItem(block, properties.useItemDescriptionPrefix());
+		*///?} else {
 		return new ItemNameBlockItem(block, properties);
 		//?}
 	}

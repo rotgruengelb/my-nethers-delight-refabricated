@@ -16,8 +16,8 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.BlockGetter;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.redstone.Orientation;
-//?}
+/*import net.minecraft.world.level.redstone.Orientation;
+*///?}
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;

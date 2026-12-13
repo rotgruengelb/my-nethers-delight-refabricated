@@ -18,8 +18,8 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 //? if >=26.3 {
-//import net.minecraft.util.Prediction;
-//?}
+/*import net.minecraft.util.Prediction;
+*///?}
 import net.minecraft.world.Containers;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -219,8 +219,8 @@ public class StuffedHoglinBlock extends HorizontalDirectionalBlock {
             BlockPos facingPos = pos.relative(state.getValue(FACING));
             worldIn.setBlock(facingPos, state.setValue(PART, BedPart.FOOT), 3);
             //? if >=1.21.11 {
-            //worldIn.updateNeighborsAt(pos, Blocks.AIR);
-            //?} else {
+            /*worldIn.updateNeighborsAt(pos, Blocks.AIR);
+            *///?} else {
             worldIn.blockUpdated(pos, Blocks.AIR);
             //?}
             state.updateNeighbourShapes(worldIn, pos, 3);
@@ -235,8 +235,8 @@ public class StuffedHoglinBlock extends HorizontalDirectionalBlock {
     @Override
     @SuppressWarnings("deprecation")
     //? if >=1.21.11 {
-    //public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-    //?} else {
+    /*public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    *///?} else {
     public net.minecraft.world.ItemInteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
     //?}
         int servings = state.getValue(SERVINGS);
@@ -265,15 +265,15 @@ public class StuffedHoglinBlock extends HorizontalDirectionalBlock {
 
             if (servings == 0) {
                 //? if >=26.4 {
-                //level.playSound(null, pos, SoundEvents.WOOD.breakSound().orElseThrow(), SoundSource.PLAYERS, 1.0F, 1.0F);
-                //?} else {
+                /*level.playSound(null, pos, SoundEvents.WOOD.breakSound().orElseThrow(), SoundSource.PLAYERS, 1.0F, 1.0F);
+                *///?} else {
                 level.playSound(null, pos, SoundEvents.WOOD_BREAK, SoundSource.PLAYERS, 1.0F, 1.0F);
                 //?}
                 level.destroyBlock(pos, true);
             } else {
                 //? if >=1.21.11 {
-                //MNDTextUtils.sendActionBar(player, MNDTextUtils.getTranslation("block.feast.use_container", (new ItemStack(Items.BOWL)).getHoverName()));
-                //?} else {
+                /*MNDTextUtils.sendActionBar(player, MNDTextUtils.getTranslation("block.feast.use_container", (new ItemStack(Items.BOWL)).getHoverName()));
+                *///?} else {
                 player.displayClientMessage(TextUtils.block("feast.use_container", (new ItemStack(Items.BOWL)).getHoverName()), true);
                 //?}
             }
@@ -283,8 +283,8 @@ public class StuffedHoglinBlock extends HorizontalDirectionalBlock {
     }
 
     //? if >=1.21.11 {
-    //protected InteractionResult cutEar(Level level, BlockPos pos, BlockState state) {
-    //?} else {
+    /*protected InteractionResult cutEar(Level level, BlockPos pos, BlockState state) {
+    *///?} else {
     protected net.minecraft.world.ItemInteractionResult cutEar(Level level, BlockPos pos, BlockState state) {
     //?}
         int servings = state.getValue(SERVINGS);
@@ -302,8 +302,8 @@ public class StuffedHoglinBlock extends HorizontalDirectionalBlock {
     }
 
     //? if >=1.21.11 {
-    //protected InteractionResult takeServing(Level level, BlockPos pos, BlockState state, Player player, InteractionHand handIn, Item serving) {
-    //?} else {
+    /*protected InteractionResult takeServing(Level level, BlockPos pos, BlockState state, Player player, InteractionHand handIn, Item serving) {
+    *///?} else {
     protected net.minecraft.world.ItemInteractionResult takeServing(Level level, BlockPos pos, BlockState state, Player player, InteractionHand handIn, Item serving) {
     //?}
         int servings = state.getValue(SERVINGS);

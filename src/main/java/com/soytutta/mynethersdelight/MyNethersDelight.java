@@ -31,8 +31,8 @@ import net.fabricmc.fabric.api.event.player.UseEntityCallback;
 //import net.fabricmc.fabric.api.recipe.v1.sync.RecipeSynchronization;
 //? if >=26.3 {
 
-//import net.fabricmc.fabric.api.item.v1.BlockTransformerHelper;
-//?} else {
+/*import net.fabricmc.fabric.api.item.v1.BlockTransformerHelper;
+*///?} else {
 import net.fabricmc.fabric.api.registry.StrippableBlockRegistry;
 import net.fabricmc.fabric.api.registry.TillableBlockRegistry;
 //?}
@@ -51,8 +51,8 @@ import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.level.block.DispenserBlock;
 //?}
 //? if >=26.3 {
-//import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
-//?}
+/*import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
+*///?}
 //? if >=26.4 {
 /*import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.core.registries.ClientRegistries;
@@ -121,7 +121,7 @@ public class MyNethersDelight {
 		});
 
 		//? if >=26.3 {
-		
+
 		/*BlockTransformerHelper.registerStripping(MNDBlocks.BLOCK_OF_POWDERY_CANNON,
 				BlockStateProvider.of(MNDBlocks.BLOCK_OF_STRIPPED_POWDERY_CANNON.defaultBlockState()));
 		BlockTransformerHelper.registerTilling(MNDBlocks.RESURGENT_SOIL,
@@ -138,8 +138,8 @@ public class MyNethersDelight {
 		LOGGER.debug("{}: { version: {}; friendly_name: {} }", MOD_ID, MOD_VERSION, MOD_FRIENDLY_NAME);
 
 		//? if >=26.4 {
-		//registerEntityRenderer(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
-		//?} else {
+		/*registerEntityRenderer(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
+		*///?} else {
 		EntityRendererRegistry.register(MNDEntityTypes.STRIDER_ROCK, ThrownItemRenderer::new);
 		//?}
 

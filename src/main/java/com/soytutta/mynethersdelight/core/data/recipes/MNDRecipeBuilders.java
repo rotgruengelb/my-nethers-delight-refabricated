@@ -13,8 +13,8 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 //? if >=26.1.2 {
-//import net.minecraft.world.item.crafting.CookingBookCategory;
-//?}
+/*import net.minecraft.world.item.crafting.CookingBookCategory;
+*///?}
 import net.minecraft.world.level.ItemLike;
 
 import java.util.Arrays;
@@ -27,8 +27,8 @@ import java.util.Arrays;
  */
 public final class MNDRecipeBuilders {
 	//? if >=1.21.11 {
-	//private static HolderGetter<Item> items = BuiltInRegistries.ITEM;
-	//? } else {
+	/*private static HolderGetter<Item> items = BuiltInRegistries.ITEM;
+	*///? } else {
 	private static HolderGetter<Item> items = null;
 	//?}
 
@@ -50,32 +50,32 @@ public final class MNDRecipeBuilders {
 
 	public static ShapedRecipeBuilder shaped(RecipeCategory category, ItemLike result) {
 		//? if >=1.21.11 {
-		//return ShapedRecipeBuilder.shaped(items, category, result);
-		//?} else {
+		/*return ShapedRecipeBuilder.shaped(items, category, result);
+		*///?} else {
 		return ShapedRecipeBuilder.shaped(category, result);
 		//?}
 	}
 
 	public static ShapedRecipeBuilder shaped(RecipeCategory category, ItemLike result, int count) {
 		//? if >=1.21.11 {
-		//return ShapedRecipeBuilder.shaped(items, category, result, count);
-		//?} else {
+		/*return ShapedRecipeBuilder.shaped(items, category, result, count);
+		*///?} else {
 		return ShapedRecipeBuilder.shaped(category, result, count);
 		//?}
 	}
 
 	public static ShapelessRecipeBuilder shapeless(RecipeCategory category, ItemLike result) {
 		//? if >=1.21.11 {
-		//return ShapelessRecipeBuilder.shapeless(items, category, result);
-		//?} else {
+		/*return ShapelessRecipeBuilder.shapeless(items, category, result);
+		*///?} else {
 		return ShapelessRecipeBuilder.shapeless(category, result);
 		//?}
 	}
 
 	public static ShapelessRecipeBuilder shapeless(RecipeCategory category, ItemLike result, int count) {
 		//? if >=1.21.11 {
-		//return ShapelessRecipeBuilder.shapeless(items, category, result, count);
-		//?} else {
+		/*return ShapelessRecipeBuilder.shapeless(items, category, result, count);
+		*///?} else {
 		return ShapelessRecipeBuilder.shapeless(category, result, count);
 		//?}
 	}
@@ -83,8 +83,8 @@ public final class MNDRecipeBuilders {
 	/** An ingredient of all the items of the given tag. */
 	public static Ingredient ingredient(TagKey<Item> tag) {
 		//? if >=1.21.11 {
-		//return Ingredient.of(items.get(tag).orElseThrow());
-		//?} else {
+		/*return Ingredient.of(items.get(tag).orElseThrow());
+		*///?} else {
 		return Ingredient.of(tag);
 		//?}
 	}
@@ -113,8 +113,8 @@ public final class MNDRecipeBuilders {
 	 */
 	public static SingleItemRecipeBuilder stonecutting(Ingredient ingredient, RecipeCategory category, ItemLike result) {
 		//? if >=26.1.2 {
-		//return SingleItemRecipeBuilder.stonecutting(ingredient, category, result, 1);
-		//?} else {
+		/*return SingleItemRecipeBuilder.stonecutting(ingredient, category, result, 1);
+		*///?} else {
 		return SingleItemRecipeBuilder.stonecutting(ingredient, category, result);
 		//?}
 	}
@@ -126,8 +126,8 @@ public final class MNDRecipeBuilders {
 	 */
 	public static SimpleCookingRecipeBuilder smelting(Ingredient ingredient, RecipeCategory category, ItemLike result, float experience, int cookingTime) {
 		//? if >=26.1.2 {
-		//return SimpleCookingRecipeBuilder.smelting(ingredient, category, CookingBookCategory.FOOD, result, experience, cookingTime);
-		//?} else {
+		/*return SimpleCookingRecipeBuilder.smelting(ingredient, category, CookingBookCategory.FOOD, result, experience, cookingTime);
+		*///?} else {
 		return SimpleCookingRecipeBuilder.smelting(ingredient, category, result, experience, cookingTime);
 		//?}
 	}

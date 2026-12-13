@@ -10,14 +10,14 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
 //? if >=1.21.11 {
-//import net.minecraft.world.entity.InsideBlockEffectApplier;
-//?}
+/*import net.minecraft.world.entity.InsideBlockEffectApplier;
+*///?}
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.redstone.Orientation;
-//?}
+/*import net.minecraft.world.level.redstone.Orientation;
+*///?}
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.*;
@@ -25,8 +25,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.block.state.properties.EnumProperty;
-//?} else {
+/*import net.minecraft.world.level.block.state.properties.EnumProperty;
+*///?} else {
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 //?}
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
@@ -41,8 +41,8 @@ import org.jetbrains.annotations.Nullable;
 public class AbstractTrophyBlock extends Block implements SimpleWaterloggedBlock {
 
     //? if >=1.21.11 {
-    //public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
-    //?} else {
+    /*public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
+    *///?} else {
     public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
     //?}
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;

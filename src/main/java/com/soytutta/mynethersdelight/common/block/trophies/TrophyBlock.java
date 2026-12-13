@@ -130,8 +130,8 @@ public class TrophyBlock extends AbstractTrophyBlock {
     @Override
     @SuppressWarnings("deprecation")
     //? if >=1.21.11 {
-    //public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-    //?} else {
+    /*public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    *///?} else {
     public net.minecraft.world.ItemInteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
     //?}
         Block block = state.getBlock();

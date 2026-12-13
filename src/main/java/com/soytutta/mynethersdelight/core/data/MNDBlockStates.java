@@ -36,8 +36,8 @@ import net.minecraft.data.models.blockstates.Variant;
 import net.minecraft.data.models.blockstates.VariantProperties;
 //?}
 //? if >=26.1.2 {
-//import net.minecraft.client.resources.model.sprite.Material;
-//?}
+/*import net.minecraft.client.resources.model.sprite.Material;
+*///?}
 
 public class MNDBlockStates extends FabricModelProvider {
 
@@ -75,8 +75,8 @@ public class MNDBlockStates extends FabricModelProvider {
 		powdery.pressurePlate(MNDBlocks.POWDERY_PRESSURE_PLATE);
 		powdery.sign(MNDBlocks.POWDERY_SIGN, MNDBlocks.POWDERY_WALL_SIGN);
 		//? if >=26.2 {
-		//powdery.customHangingSign(MNDBlocks.POWDERY_HANGING_SIGN, MNDBlocks.POWDERY_WALL_HANGING_SIGN);
-		//?}
+		/*powdery.customHangingSign(MNDBlocks.POWDERY_HANGING_SIGN, MNDBlocks.POWDERY_WALL_HANGING_SIGN);
+		*///?}
 		generator.family(MNDBlocks.POWDERY_PLANKS).generateFor(powdery.getFamily());
 
 		//? if <26.2 {
@@ -124,8 +124,8 @@ public class MNDBlockStates extends FabricModelProvider {
 				.put(TextureSlot.TOP, this.material(cropName + "_crate_top"));
 		ResourceLocation model = ModelTemplates.CUBE_BOTTOM_TOP.create(block, mapping, this.generator.modelOutput);
 		//? if >=1.21.11 {
-		//this.generator.blockStateOutput.accept(MultiVariantGenerator.dispatch(block, plainVariant(model)));
-		//?} else {
+		/*this.generator.blockStateOutput.accept(MultiVariantGenerator.dispatch(block, plainVariant(model)));
+		*///?} else {
 		this.generator.blockStateOutput.accept(BlockModelGenerators.createSimpleBlock(block, model));
 		//?}
 	}
@@ -135,8 +135,8 @@ public class MNDBlockStates extends FabricModelProvider {
 		ResourceLocation model = ModelTemplates.CUBE_ALL.createWithSuffix(block, suffix.isEmpty() ? "" : "_" + suffix,
 				TextureMapping.cube(this.material(modelName)), this.generator.modelOutput);
 		//? if >=1.21.11 {
-		//this.generator.blockStateOutput.accept(MultiVariantGenerator.dispatch(block, rotatedVariants(model)));
-		//?} else {
+		/*this.generator.blockStateOutput.accept(MultiVariantGenerator.dispatch(block, rotatedVariants(model)));
+		*///?} else {
 		this.generator.blockStateOutput.accept(BlockModelGenerators.createRotatedVariant(block, model));
 		//?}
 	}

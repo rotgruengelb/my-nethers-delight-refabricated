@@ -31,16 +31,16 @@ import net.minecraft.MethodsReturnNonnullByDefault;
 //?}
 import net.minecraft.resources.ResourceLocation;
 //? if >=1.21.11 {
-//import org.jspecify.annotations.NullMarked;
-//?}
+/*import org.jspecify.annotations.NullMarked;
+*///?}
 import net.minecraft.world.item.ItemStack;
 import org.jetbrains.annotations.NotNull;
 import vectorwing.farmersdelight.FarmersDelight;
 
 // thanks Umpaz for letting me use this code <3
 //? if >=1.21.11 {
-//@NullMarked
-//?} else {
+/*@NullMarked
+*///?} else {
 @MethodsReturnNonnullByDefault
 //?}
 public class ForgotingRecipeCategory implements IRecipeCategory<ForgotingDummy> {

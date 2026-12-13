@@ -238,7 +238,7 @@ public class EatMagmaCakeGoal extends Goal {
 
     private BlockPos findNearbyCake() {
         //? if >=26.3 {
-        
+
         /*BlockPos origin = this.frog.blockPosition();
         BlockPos closest = null;
         double closestDistance = Double.MAX_VALUE;
@@ -300,8 +300,8 @@ public class EatMagmaCakeGoal extends Goal {
                 }
 
                 				//? if >=1.21.11 {
-				//this.frog.doHurtTarget((ServerLevel) this.frog.level(), magmaCube);
-				//?} else {
+				/*this.frog.doHurtTarget((ServerLevel) this.frog.level(), magmaCube);
+				*///?} else {
 				this.frog.doHurtTarget(magmaCube);
 				//?}
                 if (magmaCube.isAlive()) {

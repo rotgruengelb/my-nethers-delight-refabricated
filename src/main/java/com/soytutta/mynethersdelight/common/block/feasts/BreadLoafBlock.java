@@ -20,8 +20,8 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.ScheduledTickAccess;
-//?}
+/*import net.minecraft.world.level.ScheduledTickAccess;
+*///?}
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.util.RandomSource;
@@ -31,8 +31,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 //? if >=1.21.11 {
-//import net.minecraft.world.level.block.state.properties.EnumProperty;
-//?} else {
+/*import net.minecraft.world.level.block.state.properties.EnumProperty;
+*///?} else {
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 //?}
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
@@ -51,8 +51,8 @@ import java.util.function.Supplier;
 public class BreadLoafBlock extends Block
 {
     //? if >=1.21.11 {
-    //public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
-    //?} else {
+    /*public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
+    *///?} else {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     //?}
     public static final IntegerProperty BITES = IntegerProperty.create("bites", 0, 4);
@@ -88,8 +88,8 @@ public class BreadLoafBlock extends Block
 
     @Override
     //? if >=1.21.11 {
-    //public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
-    //?} else {
+    /*public InteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
+    *///?} else {
     public net.minecraft.world.ItemInteractionResult useItemOn(ItemStack heldStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hit) {
     //?}
         if (MNDTools.isKnife(heldStack)) {
@@ -136,8 +136,8 @@ public class BreadLoafBlock extends Block
     }
 
     //? if >=1.21.11 {
-    //protected InteractionResult cutSlice(Level level, BlockPos pos, BlockState state, Player player) {
-    //?} else {
+    /*protected InteractionResult cutSlice(Level level, BlockPos pos, BlockState state, Player player) {
+    *///?} else {
     protected net.minecraft.world.ItemInteractionResult cutSlice(Level level, BlockPos pos, BlockState state, Player player) {
     //?}
         int bites = state.getValue(BITES);
@@ -151,8 +151,8 @@ public class BreadLoafBlock extends Block
         ItemUtils.spawnItemEntity(level, this.getBreadSliceItem(), pos.getX() + 0.5, pos.getY() + 0.3, pos.getZ() + 0.5,
                 direction.getStepX() * 0.15, 0.05, direction.getStepZ() * 0.15);
         //? if >=26.4 {
-        //level.playSound(null, pos, SoundEvents.WOOL.breakSound().orElseThrow(), SoundSource.PLAYERS, 0.8F, 0.8F);
-        //?} else {
+        /*level.playSound(null, pos, SoundEvents.WOOL.breakSound().orElseThrow(), SoundSource.PLAYERS, 0.8F, 0.8F);
+        *///?} else {
         level.playSound(null, pos, SoundEvents.WOOL_BREAK, SoundSource.PLAYERS, 0.8F, 0.8F);
         //?}
         return MNDItemResults.SUCCESS;

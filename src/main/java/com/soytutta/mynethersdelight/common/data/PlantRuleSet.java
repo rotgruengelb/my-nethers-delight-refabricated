@@ -5,8 +5,8 @@ import com.mojang.serialization.DataResult;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 // 26.2 split the criterion package into the triggers and the predicates.
 //? if >=26.2 {
-//import net.minecraft.advancements.predicates.StatePropertiesPredicate;
-//?} else {
+/*import net.minecraft.advancements.predicates.StatePropertiesPredicate;
+*///?} else {
 import net.minecraft.advancements.critereon.StatePropertiesPredicate;
 //?}
 import net.minecraft.core.BlockPos;

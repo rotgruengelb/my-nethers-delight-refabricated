@@ -15,8 +15,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 //? if >=26.4 {
-//import net.minecraft.core.HolderGetter;
-//?} else {
+/*import net.minecraft.core.HolderGetter;
+*///?} else {
 import net.minecraft.core.RegistryAccess;
 //?}
 

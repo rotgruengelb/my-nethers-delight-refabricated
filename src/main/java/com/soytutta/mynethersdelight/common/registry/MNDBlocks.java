@@ -134,8 +134,8 @@ public class MNDBlocks {
 
 	private static Properties dropsLike(Properties properties, Block block) {
 		//? if >=1.21.11 {
-		//return properties.overrideLootTable(block.getLootTable());
-		//?} else {
+		/*return properties.overrideLootTable(block.getLootTable());
+		*///?} else {
 		return properties.dropsLike(block);
 		//?}
 	}

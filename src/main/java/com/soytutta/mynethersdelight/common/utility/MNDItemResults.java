@@ -1,8 +1,8 @@
 package com.soytutta.mynethersdelight.common.utility;
 
 //? if >=1.21.11 {
-//import net.minecraft.world.InteractionResult;
-//?} else {
+/*import net.minecraft.world.InteractionResult;
+*///?} else {
 //?}
 
 public final class MNDItemResults {

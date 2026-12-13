@@ -3,8 +3,8 @@ package com.soytutta.mynethersdelight.common.item;
 import net.minecraft.world.item.Item;
 
 //? if >=1.21.11 {
-//import vectorwing.farmersdelight.common.item.ConsumableItem;
-//?} else {
+/*import vectorwing.farmersdelight.common.item.ConsumableItem;
+*///?} else {
 import vectorwing.farmersdelight.common.item.DrinkableItem;
 //?}
 

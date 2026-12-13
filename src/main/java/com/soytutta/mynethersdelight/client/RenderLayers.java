@@ -16,8 +16,8 @@ public final class RenderLayers {
 
 	public static void cutout(Block block) {
 		//? if >=1.21.11 <26.1.2 {
-		//BlockRenderLayerMap.putBlock(block, ChunkSectionLayer.CUTOUT);
-		//?} else if <26.1.2 {
+		/*BlockRenderLayerMap.putBlock(block, ChunkSectionLayer.CUTOUT);
+		*///?} else if <26.1.2 {
 		BlockRenderLayerMap.INSTANCE.putBlock(block, RenderType.cutout());
 		//?}
 	}

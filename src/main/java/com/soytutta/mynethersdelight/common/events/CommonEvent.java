@@ -137,8 +137,8 @@ public class CommonEvent {
 				if (spawned instanceof Slime mobCopy) {
 					mobCopy.setSize(slime.getSize() - 1, true);
 					//? if >=1.21.11 {
-					//mobCopy.snapTo(mob.getX() + i, mob.getY(), mob.getZ() + i, mob.getYRot(), mob.getXRot());
-					//?} else {
+					/*mobCopy.snapTo(mob.getX() + i, mob.getY(), mob.getZ() + i, mob.getYRot(), mob.getXRot());
+					*///?} else {
 					mobCopy.moveTo(mob.getX() + i, mob.getY(), mob.getZ() + i, mob.getYRot(), mob.getXRot());
 					//?}
 					mob.level().addFreshEntity(mobCopy);
@@ -163,8 +163,8 @@ public class CommonEvent {
 
 		failureCase.getSetupAction().accept(mob, newMob);
 		//? if >=1.21.11 {
-		//newMob.snapTo(mob.getX(), mob.getY(), mob.getZ(), mob.getYRot(), mob.getXRot());
-		//?} else {
+		/*newMob.snapTo(mob.getX(), mob.getY(), mob.getZ(), mob.getYRot(), mob.getXRot());
+		*///?} else {
 		newMob.moveTo(mob.getX(), mob.getY(), mob.getZ(), mob.getYRot(), mob.getXRot());
 		//?}
 		newMob.setYHeadRot(mob.getYHeadRot());
@@ -248,8 +248,8 @@ public class CommonEvent {
 		}
 		if (mobToAnger instanceof NeutralMob neutralMob) {
 			//? if >=1.21.11 {
-			//neutralMob.setPersistentAngerTarget(net.minecraft.world.entity.EntityReference.of(target.getUUID()));
-			//?} else {
+			/*neutralMob.setPersistentAngerTarget(net.minecraft.world.entity.EntityReference.of(target.getUUID()));
+			*///?} else {
 			neutralMob.setPersistentAngerTarget(target.getUUID());
 			//?}
 			neutralMob.startPersistentAngerTimer();

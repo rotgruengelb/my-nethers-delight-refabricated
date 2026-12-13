@@ -48,8 +48,8 @@ public class StriderRockItem extends Item implements ProjectileItem {
         }
 
         //? if >=1.21.11 {
-        //return level.isClientSide ? InteractionResult.SUCCESS : InteractionResult.CONSUME;
-        //?} else {
+        /*return level.isClientSide ? InteractionResult.SUCCESS : InteractionResult.CONSUME;
+        *///?} else {
         return InteractionResultHolder.sidedSuccess(itemStack, level.isClientSide);
         //?}
     }

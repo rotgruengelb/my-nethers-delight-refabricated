@@ -94,8 +94,8 @@ public class BlazierTemperatureRecipe extends CustomRecipe {
 
     @Override
 	//? if >=26.1.2 {
-    //public ItemStack assemble(CraftingInput input) {
-	//?} else {
+    /*public ItemStack assemble(CraftingInput input) {
+	*///?} else {
 	public ItemStack assemble(CraftingInput input, HolderLookup.Provider registries) {
 	//?}
         ItemStack blazier = findBlazier(input);
@@ -169,8 +169,8 @@ public class BlazierTemperatureRecipe extends CustomRecipe {
 
     @Override
     //? if >=1.21.11 {
-    //public RecipeSerializer<? extends CustomRecipe> getSerializer() {
-    //?} else {
+    /*public RecipeSerializer<? extends CustomRecipe> getSerializer() {
+    *///?} else {
     public RecipeSerializer<? extends CraftingRecipe> getSerializer() {
     //?}
         return this.heating

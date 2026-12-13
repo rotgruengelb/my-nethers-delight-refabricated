@@ -13,8 +13,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
 //? if >=26.2 {
 
-//import net.minecraft.tags.BlockItemTags;
-//?}
+/*import net.minecraft.tags.BlockItemTags;
+*///?}
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import vectorwing.farmersdelight.common.registry.ModBlocks;
@@ -76,8 +76,8 @@ public class MNDBlockTags extends FabricTagProvider.BlockTagProvider {
 
 		this.tag(BlockTags.MUSHROOM_GROW_BLOCK).add(keyOf(MNDBlocks.LETIOS_COMPOST, MNDBlocks.RESURGENT_SOIL, MNDBlocks.RESURGENT_SOIL_FARMLAND));
 		//? if >=26.1.2 {
-		//this.tag(BlockTags.GROWS_CROPS).add(keyOf(MNDBlocks.RESURGENT_SOIL, MNDBlocks.RESURGENT_SOIL_FARMLAND));
-		//?}
+		/*this.tag(BlockTags.GROWS_CROPS).add(keyOf(MNDBlocks.RESURGENT_SOIL, MNDBlocks.RESURGENT_SOIL_FARMLAND));
+		*///?}
 		// https://github.com/rotgruengelb/my-nethers-delight-refabricated/issues/18
 		//? if >=26.3 {
 		/*this.tag(BlockTags.DANGEROUS_FOR_TELEPORTATION).add(keyOf(MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CANE));
@@ -87,8 +87,8 @@ public class MNDBlockTags extends FabricTagProvider.BlockTagProvider {
 		this.tag(BlockTags.FENCES).add(keyOf(MNDBlocks.POWDERY_FENCE));
 		// https://github.com/rotgruengelb/my-nethers-delight-refabricated/issues/17
 		//? if >=26.4 {
-		//this.tag(BlockTags.PATHFINDING_DAMAGING).add(keyOf(MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CANE));
-		//?}
+		/*this.tag(BlockTags.PATHFINDING_DAMAGING).add(keyOf(MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CANE));
+		*///?}
 	}
 
 	protected void registerForgeTags() {
@@ -106,14 +106,14 @@ public class MNDBlockTags extends FabricTagProvider.BlockTagProvider {
 		this.tag(MNDTags.Blocks.POWDERY_BLOCKS).add(keyOf(MNDBlocks.BLOCK_OF_POWDERY_CANNON, MNDBlocks.BLOCK_OF_STRIPPED_POWDERY_CANNON));
 		this.tag(MNDTags.BELOW_PROPAGATE_PLANT).add(keyOf(Blocks.SPORE_BLOSSOM, Blocks.HANGING_ROOTS, Blocks.GLOW_LICHEN));
 		//? if >=1.21.11 {
-		//this.tag(MNDTags.ABOVE_PROPAGATE_PLANT).add(keyOf(Blocks.KELP, Blocks.LILY_PAD, Blocks.DEAD_BUSH, Blocks.GLOW_LICHEN)).addTag(BlockTags.SAPLINGS).addTag(BlockTags.CROPS);
-		//?} else {
+		/*this.tag(MNDTags.ABOVE_PROPAGATE_PLANT).add(keyOf(Blocks.KELP, Blocks.LILY_PAD, Blocks.DEAD_BUSH, Blocks.GLOW_LICHEN)).addTag(BlockTags.SAPLINGS).addTag(BlockTags.CROPS);
+		*///?} else {
 		this.getOrCreateTagBuilder(MNDTags.ABOVE_PROPAGATE_PLANT).add(keyOf(Blocks.KELP, Blocks.LILY_PAD, Blocks.DEAD_BUSH, Blocks.GLOW_LICHEN)).forceAddTag(BlockTags.SAPLINGS).forceAddTag(BlockTags.CROPS);
 		//?}
 
 		//? if >=1.21.11 {
-		//this.tag(MNDTags.RESURGENT_SOIL_PLANT).add(keyOf(Blocks.CACTUS)).addTag(MNDTags.ABOVE_PROPAGATE_PLANT).addTag(MNDTags.BELOW_PROPAGATE_PLANT).addTag(BlockTags.MINEABLE_WITH_HOE).addTag(BlockTags.SWORD_EFFICIENT);
-		//?} else {
+		/*this.tag(MNDTags.RESURGENT_SOIL_PLANT).add(keyOf(Blocks.CACTUS)).addTag(MNDTags.ABOVE_PROPAGATE_PLANT).addTag(MNDTags.BELOW_PROPAGATE_PLANT).addTag(BlockTags.MINEABLE_WITH_HOE).addTag(BlockTags.SWORD_EFFICIENT);
+		*///?} else {
 		this.getOrCreateTagBuilder(MNDTags.RESURGENT_SOIL_PLANT).add(keyOf(Blocks.CACTUS)).addTag(MNDTags.ABOVE_PROPAGATE_PLANT).addTag(MNDTags.BELOW_PROPAGATE_PLANT).forceAddTag(BlockTags.MINEABLE_WITH_HOE).forceAddTag(BlockTags.SWORD_EFFICIENT);
 		//?}
 
@@ -128,21 +128,21 @@ public class MNDBlockTags extends FabricTagProvider.BlockTagProvider {
 
 		this.tag(MNDTags.SHOWCASE_ACTIVATORS).add(keyOf(Blocks.WITHER_ROSE, Blocks.SOUL_SAND, MNDBlocks.LETIOS_COMPOST, MNDBlocks.RESURGENT_SOIL, Blocks.NETHER_WART, Blocks.CRIMSON_FUNGUS, MNDBlocks.CRIMSON_FUNGUS_COLONY, Blocks.WARPED_FUNGUS, MNDBlocks.WARPED_FUNGUS_COLONY, Blocks.RED_MUSHROOM, Blocks.BROWN_MUSHROOM, Blocks.TWISTING_VINES, Blocks.WEEPING_VINES, Blocks.BONE_BLOCK)).add(keyOf(ModBlocks.RED_MUSHROOM_COLONY.get(), ModBlocks.BROWN_MUSHROOM_COLONY.get()));
 		//? if >=1.21.11 {
-		//this.tag(MNDTags.SHOWCASE_FLAMES).add(keyOf(Blocks.MAGMA_BLOCK, MNDBlocks.MAGMA_CAKE_BLOCK, Blocks.LANTERN, Blocks.TORCH, MNDBlocks.POWDERY_TORCH, Blocks.SOUL_TORCH, Blocks.SOUL_LANTERN, Blocks.FURNACE, Blocks.SMOKER, Blocks.BLAST_FURNACE, MNDBlocks.NETHER_STOVE)).add(keyOf(ModBlocks.STOVE.get())).addTag(BlockTags.CAMPFIRES).addTag(BlockTags.CANDLES);
-		//?} else {
+		/*this.tag(MNDTags.SHOWCASE_FLAMES).add(keyOf(Blocks.MAGMA_BLOCK, MNDBlocks.MAGMA_CAKE_BLOCK, Blocks.LANTERN, Blocks.TORCH, MNDBlocks.POWDERY_TORCH, Blocks.SOUL_TORCH, Blocks.SOUL_LANTERN, Blocks.FURNACE, Blocks.SMOKER, Blocks.BLAST_FURNACE, MNDBlocks.NETHER_STOVE)).add(keyOf(ModBlocks.STOVE.get())).addTag(BlockTags.CAMPFIRES).addTag(BlockTags.CANDLES);
+		*///?} else {
 		this.getOrCreateTagBuilder(MNDTags.SHOWCASE_FLAMES).add(keyOf(Blocks.MAGMA_BLOCK, MNDBlocks.MAGMA_CAKE_BLOCK, Blocks.LANTERN, Blocks.TORCH, MNDBlocks.POWDERY_TORCH, Blocks.SOUL_TORCH, Blocks.SOUL_LANTERN, Blocks.FURNACE, Blocks.SMOKER, Blocks.BLAST_FURNACE, MNDBlocks.NETHER_STOVE)).add(keyOf(ModBlocks.STOVE.get())).forceAddTag(BlockTags.CAMPFIRES).forceAddTag(BlockTags.CANDLES);
 		//?}
 
 		this.tag(MNDTags.LETIOS_ACTIVATORS).add(keyOf(Blocks.TWISTING_VINES_PLANT, Blocks.WEEPING_VINES_PLANT)).addTag(MNDTags.SHOWCASE_ACTIVATORS);
 		//? if >=1.21.11 {
-		//this.tag(MNDTags.LETIOS_FLAMES).add(keyOf(Blocks.LAVA_CAULDRON, MNDBlocks.POWDERY_CANE, MNDBlocks.POWDERY_CANNON, MNDBlocks.BULLET_PEPPER, MNDBlocks.GHASTA_WITH_CREAM_BLOCK, MNDBlocks.POTTED_BULLET_PEPPER, MNDBlocks.WALL_POWDERY_TORCH, Blocks.WALL_TORCH)).addTag(MNDTags.SHOWCASE_FLAMES).addTag(ModTags.HEAT_SOURCES).addTag(BlockTags.CANDLE_CAKES).addTag(BlockTags.FIRE).add(keyOf(Blocks.LAVA));
-		//?} else {
+		/*this.tag(MNDTags.LETIOS_FLAMES).add(keyOf(Blocks.LAVA_CAULDRON, MNDBlocks.POWDERY_CANE, MNDBlocks.POWDERY_CANNON, MNDBlocks.BULLET_PEPPER, MNDBlocks.GHASTA_WITH_CREAM_BLOCK, MNDBlocks.POTTED_BULLET_PEPPER, MNDBlocks.WALL_POWDERY_TORCH, Blocks.WALL_TORCH)).addTag(MNDTags.SHOWCASE_FLAMES).addTag(ModTags.HEAT_SOURCES).addTag(BlockTags.CANDLE_CAKES).addTag(BlockTags.FIRE).add(keyOf(Blocks.LAVA));
+		*///?} else {
 		this.getOrCreateTagBuilder(MNDTags.LETIOS_FLAMES).add(keyOf(Blocks.LAVA_CAULDRON, MNDBlocks.POWDERY_CANE, MNDBlocks.POWDERY_CANNON, MNDBlocks.BULLET_PEPPER, MNDBlocks.GHASTA_WITH_CREAM_BLOCK, MNDBlocks.POTTED_BULLET_PEPPER, MNDBlocks.WALL_POWDERY_TORCH, Blocks.WALL_TORCH)).forceAddTag(MNDTags.SHOWCASE_FLAMES).forceAddTag(ModTags.HEAT_SOURCES).forceAddTag(BlockTags.CANDLE_CAKES).forceAddTag(BlockTags.FIRE).add(keyOf(Blocks.LAVA));
 		//?}
 
 		//? if >=1.21.11 {
-		//this.tag(MNDTags.POWDERY_CANNON_PLANTABLE_ON).add(keyOf(Blocks.MAGMA_BLOCK, MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CHUBBY_SAPLING)).addTag(ConventionalBlockTags.GRAVELS).addTag(ConventionalBlockTags.NETHERRACKS).addTag(BlockTags.NYLIUM).addTag(BlockTags.SAND).addTag(BlockTags.DIRT).addTag(BlockTags.BASE_STONE_NETHER).addTag(BlockTags.SOUL_SPEED_BLOCKS);
-		//?} else {
+		/*this.tag(MNDTags.POWDERY_CANNON_PLANTABLE_ON).add(keyOf(Blocks.MAGMA_BLOCK, MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CHUBBY_SAPLING)).addTag(ConventionalBlockTags.GRAVELS).addTag(ConventionalBlockTags.NETHERRACKS).addTag(BlockTags.NYLIUM).addTag(BlockTags.SAND).addTag(BlockTags.DIRT).addTag(BlockTags.BASE_STONE_NETHER).addTag(BlockTags.SOUL_SPEED_BLOCKS);
+		*///?} else {
 		this.getOrCreateTagBuilder(MNDTags.POWDERY_CANNON_PLANTABLE_ON).add(keyOf(Blocks.MAGMA_BLOCK, MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CHUBBY_SAPLING)).forceAddTag(ConventionalBlockTags.GRAVELS).forceAddTag(ConventionalBlockTags.NETHERRACKS).forceAddTag(BlockTags.NYLIUM).forceAddTag(BlockTags.SAND).forceAddTag(BlockTags.DIRT).forceAddTag(BlockTags.BASE_STONE_NETHER).forceAddTag(BlockTags.SOUL_SPEED_BLOCKS);
 		//?}
 		this.tag(MNDTags.POWDERY_CANE).add(keyOf(MNDBlocks.POWDERY_CANNON, MNDBlocks.POWDERY_CANE, MNDBlocks.BULLET_PEPPER));

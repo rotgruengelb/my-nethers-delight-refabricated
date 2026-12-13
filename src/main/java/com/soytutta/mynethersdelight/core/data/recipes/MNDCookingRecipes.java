@@ -25,16 +25,16 @@ public class MNDCookingRecipes {
 
 	private static CookingPotRecipeBuilder cookingPotRecipe(ItemLike result, int count, int cookingTime, float experience) {
 		//? if >=1.21.11 {
-		//return CookingPotRecipeBuilder.cookingPotRecipe(MNDRecipeBuilders.items(), result, count, cookingTime, experience);
-		//?} else {
+		/*return CookingPotRecipeBuilder.cookingPotRecipe(MNDRecipeBuilders.items(), result, count, cookingTime, experience);
+		*///?} else {
 		return CookingPotRecipeBuilder.cookingPotRecipe(result, count, cookingTime, experience);
 		//?}
 	}
 
 	private static CookingPotRecipeBuilder cookingPotRecipe(ItemLike result, int count, int cookingTime, float experience, ItemLike container) {
 		//? if >=1.21.11 {
-		//return CookingPotRecipeBuilder.cookingPotRecipe(MNDRecipeBuilders.items(), result, count, cookingTime, experience, container);
-		//?} else {
+		/*return CookingPotRecipeBuilder.cookingPotRecipe(MNDRecipeBuilders.items(), result, count, cookingTime, experience, container);
+		*///?} else {
 		return CookingPotRecipeBuilder.cookingPotRecipe(result, count, cookingTime, experience, container);
 		//?}
 	}

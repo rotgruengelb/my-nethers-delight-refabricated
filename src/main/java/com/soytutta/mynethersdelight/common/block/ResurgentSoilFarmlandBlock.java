@@ -34,8 +34,8 @@ public class ResurgentSoilFarmlandBlock extends FarmBlock {
 
     public ResurgentSoilFarmlandBlock(Properties properties) {
         //? if >=26.3 {
-        //super(MNDBlocks.RESURGENT_SOIL, properties);
-        //?} else {
+        /*super(MNDBlocks.RESURGENT_SOIL, properties);
+        *///?} else {
         super(properties);
         //?}
     }

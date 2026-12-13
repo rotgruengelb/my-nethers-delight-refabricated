@@ -10,8 +10,8 @@ public final class MNDEntities {
 
 	public static <T extends Entity> T create(EntityType<T> type, Level level) {
 		//? if >=1.21.11 {
-		//return type.create(level, net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);
-		//?} else {
+		/*return type.create(level, net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);
+		*///?} else {
 		return type.create(level);
 		//?}
 	}

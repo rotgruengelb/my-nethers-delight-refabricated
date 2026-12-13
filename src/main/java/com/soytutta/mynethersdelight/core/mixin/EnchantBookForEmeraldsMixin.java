@@ -13,8 +13,8 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 //? if >=1.21.11 {
-//import net.minecraft.server.level.ServerLevel;
-//?}
+/*import net.minecraft.server.level.ServerLevel;
+*///?}
 
 @MixinEnvironment(type = MixinEnvironment.Env.MAIN)
 @Mixin(targets = "net.minecraft.world.entity.npc.VillagerTrades$EnchantBookForEmeralds")
