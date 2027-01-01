@@ -24,10 +24,11 @@ stonecutter {
 		fun match(version: String, vararg loaders: String) =
 			loaders.forEach { version("$version-$it", version).buildscript = "build.$it.gradle.kts" }
 
+		match("26.4.1", "fabric")
 		match("26.4", "fabric")
 		match("26.3", "fabric")
 		match("26.2", "fabric")
-		match("26.1.2", "fabric")
+		match("26.1.2", "fabric") // 26.1.2 marked for removal
 		match("1.21.11", "fabric")
 		match("1.21.1", "fabric")
 
