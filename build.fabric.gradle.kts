@@ -106,7 +106,6 @@ repositories {
 	strictMaven("https://maven.terraformersmc.com/", "com.terraformersmc") { name = "TerraformersMC" }
 	strictMaven("https://api.modrinth.com/maven", "maven.modrinth") { name = "Modrinth" }
 	strictMaven("https://repo.sleeping.town/", "folk.sisby") { name = "Sleeping Town" }
-	strictMaven("https://maven.cassian.cc/", "vectorwing") { name = "Cassian's Maven" }
 	strictMaven("https://maven.blamejared.com/", "mezz.jei", "net.mezzdev.config") { name = "BlameJared" }
 	strictMaven("https://jitpack.io", "com.github.Chocohead") { name = "JitPack" }
 }
@@ -134,9 +133,7 @@ dependencies {
 	implementation("folk.sisby:kaleido-config:0.3.3+1.3.2")
 	include("folk.sisby:kaleido-config:0.3.3+1.3.2")
 
-	modImplementation("vectorwing:FarmersDelight:${prop("deps.farmers-delight")}+refabricated") {
-		exclude(group = "net.fabricmc")
-	}
+	modImplementation("maven.modrinth:farmers-delight-refabricated:${prop("deps.farmers-delight")}")
 
 	if (sc.current.parsed >= "26.4.1") {
 		modCompileOnly("mezz.jei:jei-26.4-common-api:${prop("deps.jei")}")
@@ -201,11 +198,6 @@ stonecutter {
 		replace("SoundEvents.HONEY_DRINK", "SoundEvents.HONEY_DRINK.value()")
 		replace("net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider", "net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider")
 	}
-	replacements.string(current.parsed >= "1.21.11" && current.parsed < "26.1.2") {
-		replace("DefaultStoveRenderer", "StoveRenderer")
-		replace("instanceof TomatoBlock", "instanceof TomatoVineBlock")
-		replace("vectorwing.farmersdelight.common.block.TomatoBlock", "vectorwing.farmersdelight.common.block.TomatoVineBlock")
-	}
 	replacements.string(current.parsed >= "26.1.2") {
 		replace("FabricDataOutput", "FabricPackOutput")
 		replace("net.fabricmc.fabric.api.registry.LandPathNodeTypesRegistry", "net.fabricmc.fabric.api.registry.LandPathTypeRegistry")
@@ -225,7 +217,6 @@ stonecutter {
 		replace("extends FarmBlock", "extends FarmlandBlock")
 		replace("GuiGraphics guiGraphics", "GuiGraphicsExtractor guiGraphics")
 		replace(".addSupportedBlock(", ".addValidBlock(")
-		replace("CommonTags.TOOLS_KNIFE", "CommonTags.Items.TOOLS_KNIFE")
 		replace("context.getBiomeRegistryEntry()", "context.getBiomeHolder()")
 		replace("BlockTags.BAMBOO_PLANTABLE_ON", "BlockTags.SUPPORTS_BAMBOO")
 		replace("BlockTags.MUSHROOM_GROW_BLOCK", "BlockTags.OVERRIDES_MUSHROOM_LIGHT_REQUIREMENT")

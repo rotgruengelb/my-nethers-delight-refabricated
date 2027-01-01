@@ -19,8 +19,7 @@ import vectorwing.farmersdelight.refabricated.ItemAbility;
 
 public class MNDCuttingRecipes {
 	//? if >=1.21.11 {
-	/*// Farmers Delight 3.4 no longer exposes the tool tags of its cutting recipes
-	private static final Ingredient KNIVES = ingredient(vectorwing.farmersdelight.common.tag.CommonTags.TOOLS_KNIFE);
+	/*private static final Ingredient KNIVES = ingredient(vectorwing.farmersdelight.common.tag.CommonTags.Items.TOOLS_KNIFE);
 	private static final Ingredient AXES = ingredient(net.minecraft.tags.ItemTags.AXES);
 	private static final Ingredient AXES_STRIP = ingredient(net.minecraft.tags.ItemTags.AXES);
 	*///? } else {
