@@ -46,8 +46,8 @@ platform {
 
 loom {
 	accessWidenerPath = rootProject.file("src/main/resources/aw/${sc.current.version}.accesswidener")
-	val devJvmArgs = propsList("mod", "dev_jvm_args") +
-		propsList("mod", "dev_jvm_args_mixin_debug")
+	val devJvmArgs = propsList("mod", "dev_jvm_args")
+		//+ propsList("mod", "dev_jvm_args_mixin_debug")
 	runs.named("client") {
 		client()
 		generateRunConfig.set(true)
@@ -138,8 +138,13 @@ dependencies {
 		exclude(group = "net.fabricmc")
 	}
 
-	modCompileOnly("mezz.jei:jei-${prop("deps.minecraft")}-common-api:${prop("deps.jei")}")
-	modCompileOnly("mezz.jei:jei-${prop("deps.minecraft")}-fabric-api:${prop("deps.jei")}")
+	if (sc.current.parsed >= "26.4.1") {
+		modCompileOnly("mezz.jei:jei-26.4-common-api:${prop("deps.jei")}")
+		modCompileOnly("mezz.jei:jei-26.4-fabric-api:${prop("deps.jei")}")
+	} else {
+		modCompileOnly("mezz.jei:jei-${prop("deps.minecraft")}-common-api:${prop("deps.jei")}")
+		modCompileOnly("mezz.jei:jei-${prop("deps.minecraft")}-fabric-api:${prop("deps.jei")}")
+	}
 
 	// modLocalRuntime("mezz.jei:jei-${prop("deps.minecraft")}-fabric:${prop("deps.jei")}")
 }

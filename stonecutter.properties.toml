@@ -91,3 +91,11 @@ deps.fabric-loader = "0.20.1"
 deps.modmenu = "22.0.0-rc.1"
 deps.farmers-delight = "26.4-3.6.31"
 deps.jei = "32.2.0.2"
+
+[fabric."26.4.1"]
+deps.minecraft = "26.4.1"
+deps.fabric-api = "0.170.0+26.4.1"
+deps.fabric-loader = "0.20.1"
+deps.modmenu = "22.0.0-rc.2"
+deps.farmers-delight = "26.4-3.6.32"
+deps.jei = "32.5.0.15"
