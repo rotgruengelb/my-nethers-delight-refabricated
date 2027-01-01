@@ -341,6 +341,15 @@ public class PowderyCannonBlock extends BambooStalkBlock {
         return InteractionResult.PASS;
     }
 
+    // https://github.com/rotgruengelb/my-nethers-delight-refabricated/issues/32
+    @Override
+    protected float getDestroyProgress(BlockState state, Player player, BlockGetter level, BlockPos pos) {
+        if (MNDTools.isKnife(player.getMainHandItem())) {
+            return 1.0F;
+        }
+        return super.getDestroyProgress(state, player, level, pos);
+    }
+
     public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
         if (!level.isClientSide && state.getValue(PRESSURE) < 2 && !player.isCrouching()) {
             level.setBlock(pos, state.setValue(PRESSURE, state.getValue(PRESSURE) + 1), 2);
