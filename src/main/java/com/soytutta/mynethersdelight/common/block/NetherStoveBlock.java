@@ -40,9 +40,12 @@ import vectorwing.farmersdelight.common.block.entity.AbstractStoveBlockEntity;
 import vectorwing.farmersdelight.common.registry.ModSounds;
 
 public class NetherStoveBlock extends AbstractStoveBlock {
-    //? if <26.3 {
+    //? if <1.21.11 {
     public static final MapCodec<NetherStoveBlock> CODEC = simpleCodec(NetherStoveBlock::new);
     //?}
+    //? if >=1.21.11 <26.3 {
+    /*public static final MapCodec<StoveBlock> CODEC = simpleCodec(NetherStoveBlock::new);
+    *///?}
 
     public static final BooleanProperty SOUL = BooleanProperty.create("soul");
 
@@ -54,12 +57,18 @@ public class NetherStoveBlock extends AbstractStoveBlock {
                 .setValue(SOUL, false));
     }
 
-    //? if <26.1.2 {
+    //? if <1.21.11 {
     @Override
     public MapCodec<? extends BaseEntityBlock> codec() {
         return CODEC;
     }
     //?}
+    //? if >=1.21.11 <26.1.2 {
+    /*@Override
+    public MapCodec<StoveBlock> codec() {
+        return CODEC;
+    }
+    *///?}
 
     @Override
     //? if >=1.21.11 {

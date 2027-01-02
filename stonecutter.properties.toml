@@ -53,35 +53,35 @@ deps.fabric-loader = "0.19.5"
 deps.minecraft = "1.21.1"
 deps.fabric-api = "0.116.7+1.21.1"
 deps.modmenu = "11.0.4"
-deps.farmers-delight = "1.21.1-3.3.3"
+deps.farmers-delight = "1.21.1-3.3.8"
 deps.jei = "19.56.0.441"
 
 [fabric."1.21.11"]
 deps.minecraft = "1.21.11"
 deps.fabric-api = "0.141.6+1.21.11"
 deps.modmenu = "17.0.1-beta.1"
-deps.farmers-delight = "1.21.11-3.4.9"
+deps.farmers-delight = "1.21.11-3.6.16"
 deps.jei = "27.53.0.109"
 
 [fabric."26.1.2"]
 deps.minecraft = "26.1.2"
 deps.fabric-api = "0.152.1+26.1.2"
 deps.modmenu = "18.0.0-alpha.8"
-deps.farmers-delight = "26.1-3.6.6"
+deps.farmers-delight = "26.1-3.6.33"
 deps.jei = "29.47.0.111"
 
 [fabric."26.2"]
 deps.minecraft = "26.2"
 deps.fabric-api = "0.161.0+26.2"
 deps.modmenu = "20.0.2"
-deps.farmers-delight = "26.2-3.6.7"
+deps.farmers-delight = "26.2-3.6.30"
 deps.jei = "30.47.0.239"
 
 [fabric."26.3"]
 deps.minecraft = "26.3"
 deps.fabric-api = "0.165.0+26.3"
 deps.modmenu = "21.0.0"
-deps.farmers-delight = "26.3-3.6.29"
+deps.farmers-delight = "26.3-3.6.33"
 deps.jei = "31.16.0.90"
 
 [fabric."26.4"]
@@ -89,7 +89,7 @@ deps.minecraft = "26.4"
 deps.fabric-api = "0.169.3+26.4"
 deps.fabric-loader = "0.20.1"
 deps.modmenu = "22.0.0-rc.1"
-deps.farmers-delight = "26.4-3.6.31"
+deps.farmers-delight = "26.4-3.6.33"
 deps.jei = "32.2.0.2"
 
 [fabric."26.4.1"]
@@ -97,5 +97,5 @@ deps.minecraft = "26.4.1"
 deps.fabric-api = "0.170.0+26.4.1"
 deps.fabric-loader = "0.20.1"
 deps.modmenu = "22.0.0-rc.2"
-deps.farmers-delight = "26.4-3.6.32"
+deps.farmers-delight = "26.4-3.6.33"
 deps.jei = "32.5.0.15"
